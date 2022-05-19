@@ -98,7 +98,7 @@ You can manually enter information for all rows, either by clicking the number o
 ~~Opening Special Traits by clicking the cog allows you to enable tracking Solarian Attunement in combat.~~ This has been removed from the system, and replaced with the much more robust [Actor Resources.](https://docs.google.com/document/d/1b46l_RUvwu1XsSloSG0LFnMHnQ_o7qC4qWYZSLs77NY/edit#heading=h.g9fa8hbo314w)
 
 ### Inventory
-**Image Missing**
+![image12](https://user-images.githubusercontent.com/2079751/169414976-559edef2-ad6f-415c-96bd-006365c2e939.png)
 
 The inventory window automatically calculates wealth based on all items’ combined value, but does not take credits or UPBs into account. You can change your available credits and UPBs in the top right.
 
@@ -113,22 +113,22 @@ Move items into containers by dragging them to the container. Weapons are consid
 The blue bar at the bottom of the page shows how much you’re currently carrying, and what your total limit is. The halfway point marked on the bar is when you’re encumbered.
 
 ### Features page
-**Image Missing**
+![image62](https://user-images.githubusercontent.com/2079751/169414953-16388504-b156-4299-b145-7b0287c4dbee.png)
 
 You can see, and edit, individual classes’ levels and what type of actions abilities are. Clicking an item’s name shows descriptions and details about the item.
 
 ### Spellbook page
-**Image Missing**
+![image33](https://user-images.githubusercontent.com/2079751/169414905-31633357-4310-48cc-a1dc-e3d020e16c87.png)
 
 You can see spells’ levels and edit how many spell slots you have for a specific level, both current and total. Clicking a spell’s name shows its descriptions and some basic details about the spell. In this case, Acidic Mist shows its area size and type, what kind of action it is, range, and duration.
 
 ### Modifiers Page
-**Image Missing**
+![image21](https://user-images.githubusercontent.com/2079751/169414993-cf979fc7-f6ba-4491-8d64-ea553241ca14.png)
 
 The modifiers page lets you toggle the common conditions, and it applies the appropriate modifiers. You can also add custom modifiers under the temporary and permanent pages.
 
 ### Biography Page
-**Image Missing**
+![image14](https://user-images.githubusercontent.com/2079751/169414984-170e5a51-f813-4b0b-9ae2-73f885fc2693.png)
 
 Click the button in the upper right corner to enter edit mode.
 
@@ -149,29 +149,29 @@ By default SFRPG comes with the following compendiums.
 * **SFRPG Rules**: Used to make lists which are easier to read, sorting weapons and armor by type, spells by class, etc. Not up to date. Missing most things added after CRB.
 * **Tables / Rolltables**: Has a rollable table that lets you roll for the confusion condition.
 
-**Image Missing**
+![image59](https://user-images.githubusercontent.com/2079751/169414944-35cdf249-67aa-41be-83d0-80f09d640177.png)
 
 Click Compendium Packs in the sidebar and pick a compendium. Drag and drop an item to your character sheet. It’s now on your character.
 
 You can search for an item in the compendium window that opens. At the bottom of the compendium sidebar, there is also an alternative to open the equipment, spells and starship components compendiums in a window that lets you filter on certain properties, like weapon type and subtype.
 
 ## Modifying an object
-**Image Missing**
+![image8](https://user-images.githubusercontent.com/2079751/169414970-541fdb54-9239-4da0-a88f-71f444137b53.png)
 
 If you want to modify an object on your character sheet, you click the edit button on the right side. It opens a new window where you can edit the object’s description, details and modifiers. If you want to change a class’s level, you do that under details.
 
-**Image Missing**
+![image5](https://user-images.githubusercontent.com/2079751/169414966-1deafd13-cf5b-4fd5-9060-f5912ab30e3f.png)
 
 Most things can be changed here about objects, and each object’s details mage will be different based on its type; a weapon will let you change attack and damage modifiers, an armor will let you change its ACs and dex cap, a spell will let you change damage and DCs. There are more things that can be edited on each of those types, but it gives you a general idea.
 
 # Using skills, items and abilities
 Clicking something that is “rollable” opens up a roll dialogue window. You can add any situational bonus (or penalties) in the Situational Bonus window. You can choose Roll Mode to either be public, privately to only GM, privately for yourself. 
 
-**Image Missing**
+![image39](https://user-images.githubusercontent.com/2079751/169414912-cb25a116-cf6f-4d2b-96f8-43447073974e.png)
 
 Clicking an object’s icon posts the item to chat, along with some nifty things; description, some information details, and buttons for attack, damage and saving throws.
 
-**Image Missing**
+![image27](https://user-images.githubusercontent.com/2079751/169414892-f8a2414c-cbcc-4d70-9a07-e42df2b42abc.png)
 
 Clicking any of the buttons makes the relevant roll. Note that if you have several tokens that you control in the current scene, make sure you have the one you want to be rolling to be targeted - this won’t be relevant to most players, since they’ll only have access to their own token. The person getting targeted by the effect clicks the save button, and it will roll that actor’s save instead of the one making the attack.
 
@@ -183,11 +183,11 @@ Either click the weapon or attack’s icon to post it to chat and click from the
 
 An attack roll has several options in the roll window by default. 
 
-**Image Missing**
+![image13](https://user-images.githubusercontent.com/2079751/169414981-4a470b0f-2dd8-4b67-96a9-5b13fdbbb318.png)
 
 Check the box with the modifier you want to use. If you’re making a full attack, you need to make two separate rolls with Full Attack checked.
 
-**Image Missing**
+![image42](https://user-images.githubusercontent.com/2079751/169414915-45ad8f63-f70f-4f1f-af8d-0853b16283fe.png)
 
 The damage roll lets you choose between a normal and critical. Critical roll will roll the damage twice.
 
@@ -199,11 +199,11 @@ To resolve rolled damage dealt to a character you’re controlling, you have a f
 * Change it in your character sheet.
 * Apply it to your token. You can use either flat values, which changes it to that number (writing just 5 makes the value 5), or add/remove by writing +X (writing +5 in the window with 20, makes it 25).
 
-**Image Missing**
+![image11](https://user-images.githubusercontent.com/2079751/169414974-e23deddd-3fd0-4b9d-845e-0c4485d888f1.png)
 
 * Right-click the damage roll in the chat window and click the effect you want in the window that pops up.
 
-**Image Missing**
+![image3](https://user-images.githubusercontent.com/2079751/169414963-4d55d922-45a5-4114-82d4-caefade03239.png)
 
 # Custom Modifiers with examples
 This is where it can get a bit fiddly, but also where the SFRPG system shows one of its best features. For items or features you can add a custom modifier that is active either constantly, or as a roll formula that can be used contextually.
@@ -212,12 +212,12 @@ Using an android operative with the ghost specialization as an example, they wou
 
 Most things on the character sheet show what its variables are called in the tooltip that pops up when you hover over it. For what we’re interested in, we want to know how to find the strength modifier.
 
-**Image Missing**
+![image51](https://user-images.githubusercontent.com/2079751/169414926-5ccab023-8523-4294-ac4a-dded707ea993.png)
 
 Hover over Strength and it shows @abilities.str.value. Hover over the strength modifier and it shows @abilities.str.mod. 
 First we fix the Survival Knife, keeping @abilities.str.mod in mind.
 
-**Image Missing**
+![image1](https://user-images.githubusercontent.com/2079751/169414958-3dd6df6e-b2be-466e-b03f-980e4b4e2b85.png)
 
 Change Ability Modifier to Dexterity. Then make the Damage Formula 1d4 + @abilities.str.mod. The weapon now works as an operative weapon.
 
@@ -225,9 +225,9 @@ Adding Trick Attack as a custom modifier.
 
 Add Trick Attack to your character sheet. Edit, then go to Modifiers. Click +Add, then Edit on the new modifier that popped up.
 
-**Image Missing**
+![image57](https://user-images.githubusercontent.com/2079751/169414938-a282efca-3868-484e-b3c7-37f61ca26da9.png)
 
-**Image Missing**
+![image44](https://user-images.githubusercontent.com/2079751/169414917-789c550d-d59e-4dff-b286-039efd060637.png)
 
 Add a relevant Name and a Note that makes sense to you - they will be shown on the roll dialogue for damage. The Name will be what it’s called in the list and Notes will be the tooltip. 
 
@@ -237,7 +237,7 @@ Effected Attribute is most of the commonly used things you want to change; attac
 
 Trick Attack can either be added with Effected Attribute as Specific Weapon Damage and then choosing Small Arms for Specific Affected Value. If you do it that way, you’ll also want to add another similar modifier for Basic Melee (and maybe Advanced Melee if your operative is using that). That way the additional roll modifier will only show up on attacks with weapons of those types. Alternatively, you can add it with Effected Attribute as All Weapon Damage, but you’ll have to remember to not use it for weapons that can’t do Trick Attack. If you do it with Small Arms, as the example above, the damage roll with a Small Arms weapon will look like this.
 
-**Image Missing**
+![image49](https://user-images.githubusercontent.com/2079751/169414924-1b33b8bd-16de-480a-b279-42fdfe19b373.png)
 
 If the box is checked, it’ll add 3d8 to the damage roll. 
 
@@ -251,7 +251,7 @@ Next thing with Trick Attack is that we want to add the +1 bonus the Ghost speci
    1. Hovering over the Stealth skill (Ghost specialization’s Trick Attack skill), it says that it’s @skills.ste.mod. 
    1. In Damage Formula we write 1d20 + @skills.ste.mod + 1  ← the +1 is the bonus Ghost gives.
 
-**Image Missing**
+![image19](https://user-images.githubusercontent.com/2079751/169414991-6a6a7f5c-0f4c-4baa-9547-98fe6df24130.png)
 
 The result is that the Trick Attack feature now has a Damage button that does the roll we want.
 
@@ -263,11 +263,11 @@ Let’s do Constructed as well, with a custom feature and modifier.
 1. +Add
 1. Edit
 
-**Image Missing**
+![image61](https://user-images.githubusercontent.com/2079751/169414951-dd7b308f-fba0-4255-988e-d386b0b02d86.png)
 
 When you make a saving throw, Constructed will show up the same way Trick Attack did for a damage roll. It’s particularly useful that hovering over where it says Constructed shows what you wrote in Notes as a tooltip.
 
-**Image Missing**
+![image47](https://user-images.githubusercontent.com/2079751/169414921-910ca746-7783-447a-b0aa-b106af3ee429.png)
 
 Finally, let’s add the two free skill ranks Ghost gives. Make a new feature (or add it to the Ghost specialization itself if you’ve dragged it to your sheet). 
 1. +Add a passive feature
@@ -278,7 +278,7 @@ Finally, let’s add the two free skill ranks Ghost gives. Make a new feature (o
 1. Under modifier, write @classes.operative.levels - since we don’t want it to go up if we add a level of another class, we’ll have to specify which class it is. This way it will scale with every operative level you take. 
 1. Make it Modifier Type Constant, and make sure it’s enabled.
 
-**Image Missing**
+![image53](https://user-images.githubusercontent.com/2079751/169414929-6e258a3d-4d27-4b23-84d6-bea0df659756.png)
 
 # Common modifiers
 Expanding on the custom modifiers in the section above, here are some common modifiers (Work In Progress).
@@ -286,7 +286,7 @@ Expanding on the custom modifiers in the section above, here are some common mod
 ## Weapon Specialization
 Since there are four values of Weapon Specialization (0.5 per level, 1 per level, 1.5 per level and 2 per level), adding them has to be done with care, particularly as they can overlap. Adding the 1 per level weapon specialization is easy enough. The modifier is @details.level.value, the Effected Attribute is Specific Weapon Damage, and Specific Affected Value is the weapon type you want to add.
 
-**Image Missing**
+![image9](https://user-images.githubusercontent.com/2079751/169414971-978f6cec-704d-4de1-8721-fea34bdd02bb.png)
 
 But what if you want to use a Basic Melee Weapon that is also Operative? Since you only add half a level to those, and you’ve already added full level to Basic Melee Weapon, you have to subtract half a level from Operative Weapons.
 
