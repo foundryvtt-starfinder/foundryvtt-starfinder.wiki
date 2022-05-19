@@ -199,7 +199,7 @@ To resolve rolled damage dealt to a character you’re controlling, you have a f
 * Change it in your character sheet.
 * Apply it to your token. You can use either flat values, which changes it to that number (writing just 5 makes the value 5), or add/remove by writing +X (writing +5 in the window with 20, makes it 25).
 
-![image11](https://user-images.githubusercontent.com/2079751/169414974-e23deddd-3fd0-4b9d-845e-0c4485d888f1.png)
+![image60](https://user-images.githubusercontent.com/2079751/169414948-790bfafe-08c2-45ac-a5f0-2d28de1cc645.png)
 
 * Right-click the damage roll in the chat window and click the effect you want in the window that pops up.
 
@@ -286,7 +286,7 @@ Expanding on the custom modifiers in the section above, here are some common mod
 ## Weapon Specialization
 Since there are four values of Weapon Specialization (0.5 per level, 1 per level, 1.5 per level and 2 per level), adding them has to be done with care, particularly as they can overlap. Adding the 1 per level weapon specialization is easy enough. The modifier is @details.level.value, the Effected Attribute is Specific Weapon Damage, and Specific Affected Value is the weapon type you want to add.
 
-![image9](https://user-images.githubusercontent.com/2079751/169414971-978f6cec-704d-4de1-8721-fea34bdd02bb.png)
+![image55](https://user-images.githubusercontent.com/2079751/169414935-11e6dba9-ecbc-4642-aa5b-83e00f754823.png)
 
 But what if you want to use a Basic Melee Weapon that is also Operative? Since you only add half a level to those, and you’ve already added full level to Basic Melee Weapon, you have to subtract half a level from Operative Weapons.
 
@@ -294,7 +294,7 @@ This time the modifier is -ceil(@details.level.value/2). Ceil means it rounds up
 
 The Effected Attribute is Weapon Property Damage and Specific Affected Value is Operative.
 
-**Image Missing**
+![image9](https://user-images.githubusercontent.com/2079751/169414971-978f6cec-704d-4de1-8721-fea34bdd02bb.png)
 
 Adding Weapon Specialization for natural Unarmed Weapons is trickier since there is no Specific Affected Value we can use to target only Unarmed Weapons.
 
@@ -302,11 +302,11 @@ Instead, add a Roll Modifier for all Melee Weapon Damage and only tick the box w
 
 You’ll have to make a custom Unarmed Weapon item, let it be Weapon Type: Basic Melee. Add a new modifier for Basic Melee, like the first one, but make it add half level and as a Modifier Type: Roll Modifier. This time, use floor(@details.level.value/2) as a Modifier, so it rounds down.
 
-**Image Missing**
+![image52](https://user-images.githubusercontent.com/2079751/169414928-ee33ee2d-88b2-423a-b1f7-6ffe3d2e1edf.png)
 
 What that does is it gives you the option to add half your level to damage when rolling a Basic Melee weapon. 
 
-**Image Missing**
+![image54](https://user-images.githubusercontent.com/2079751/169414933-43c21c82-32bb-4fd6-94f5-c5f7550596af.png)
 
 What this does to the damage is that it adds +1 per level from Basic Melee Weapon specialization, and another +0.5 if the box is ticked. The player just has to make sure the box isn’t ticked when they’re using a melee weapon that isn’t Unarmed. 
 
@@ -317,16 +317,16 @@ Actor Resources are a way to track actor-specific things. Those resources can th
 
 Under the Features page, click +Add on the Actor Resources line. 
 
-**Image Missing**
+![image63](https://user-images.githubusercontent.com/2079751/169414955-8efafcc0-d749-4c02-a47f-81be179bf8a9.png)
 
 Type and subtype are just its name, but also allows you to set it up as a way to track modifiers elsewhere. @type.subtype.base or @type.subtype.value lets you use the actor resource as a modifier - just like you would use @details.level.value to get a character’s level - and is also what you’d use to show it in Token Tooltip Alt. Base is its current value. Value range is its minimum and maximum value. Look in the macro section for a quick and easy way to change resource values.
 
 ## Solar Attunement
-**Image Missing**
+![image56](https://user-images.githubusercontent.com/2079751/169414937-732c7c00-7fb3-4a53-941a-fa7cbe0fc9ed.png)
 
 Setting up one resource for each attunement mode would look roughly like this. Value range is 0 (unattuned) to 3 (fully attuned). The Conditional Visualization is interesting as it’ll change the icon and name of the resource in the combat tracker depending on its value. 
 
-**Image Missing**
+![image24](https://user-images.githubusercontent.com/2079751/169414999-f7890ae2-6d6e-4b39-84fc-d83ab63985dd.png)![image50](https://user-images.githubusercontent.com/2079751/169414925-3a95891a-0247-4ea9-8b26-50b0141470de.png)
 
 Photon mode adds damage whenever it’s active, and thanks to the Actor Resources we can add that as a modifier.
 
@@ -343,7 +343,7 @@ Same thing, it’ll multiply with whatever is after the first part of the line, 
 
 Put this into practice by making a new modifier under Attunement (or under any feat you prefer). Name and notes to something descriptive. Type insight, Effected Attribute to all attack damage. Constant modifier. 
 
-**Image Missing**
+![image10](https://user-images.githubusercontent.com/2079751/169414973-cdc0e796-ffc2-4552-9c4c-f8cf3cfc8cfa.png)
 
 Now it’ll only add the insight damage if the character is attuned to Photon. 
 
@@ -356,22 +356,22 @@ Another way to use actor resources is as a basis for scaling modifiers. Let’s 
 
 New Actor Resource called Negative Levels, i called it type: negative and subtype: levels, range 0-20. In the modifier window, we can now reference @resources.negative.levels. Set up a new modifier. Name and notes as something descriptive. Modifier -@resources.negative.levels. Effected Attribute to Armor Class Both. Constant modifier. For every value of the negative level resource, the character’s AC will go down by 1. 
 
-**Image Missing**
+![image41](https://user-images.githubusercontent.com/2079751/169414914-f66db3a6-58c1-48b5-bce9-e5574eb57383.png)
 
 Set up each of the modifiers you need for the Effected Attribute.
 
 # Your token
 Right-clicking your token brings up a few buttons. By default, on the left side from top to bottom is Elevation, Configuration and Targeting. On the right side it’s Assign Status Effects and Toggle Combat State.
 
-**Image Missing**
+![image40](https://user-images.githubusercontent.com/2079751/169414913-03f488d8-db5f-4463-8834-e67518eac9f5.png)
 
 Elevation is neat for keeping track of elevation in zero-g situations or during flight. Write a number and hit enter, and it’ll show just above the token.
 
-**Image Missing**
+![image11](https://user-images.githubusercontent.com/2079751/169414974-e23deddd-3fd0-4b9d-845e-0c4485d888f1.png)
 
 Configuration opens up the token settings, which has a bunch of different settings, many of which are mostly up to the GM to set. 
 
-**Image Missing**
+![image43](https://user-images.githubusercontent.com/2079751/169414916-fdd573f9-7ee6-40af-9a96-4d4217a40a9c.png)
 
 Token Name is what is displayed under your token. 
 
@@ -384,13 +384,13 @@ Token Disposition changes the outline color of the token. Green for friendly, or
 
 Another important tab is Resources.
 
-**Image Missing**
+![image31](https://user-images.githubusercontent.com/2079751/169414899-b24ae9bb-f036-45bd-9433-9d0afcb1f011.png)
 
 This is for the resource bars that can be above and below the token. Display Bars have the same settings as Display Name under the Character tab; Always For Everyone, Hover for Everyone, Hover for Owner, Never Displayed, etc. 
 
 Bar Attribute has a bunch of things you can track on your character. For ease of use, I recommend Stamina Points and Hit Points, since that lets you change it easily by editing the windows. But it can also show things like how many spell slots you have available for a specific spell, EAC/KAC, or plenty of other things. Just pick what you want from the drop-down menu (attributes.hp for Hit Points and attributes.sp for Stamina Points) and it’ll pull the information into Bar Data. Bar 1 is at the bottom, Bar 2 is at the top.
 
-**Image Missing**
+![image28](https://user-images.githubusercontent.com/2079751/169414894-d916c353-3c4b-4aea-8279-98081ad10136.png)
 
 Assign Status Effects allows you to toggle conditions the same way you can from the character sheet’s modifiers page. 
 
@@ -399,37 +399,123 @@ Toggle Combat State adds the token to the Combat Tracker, or removes it if it’
 # Combat Tracker and Initiative
 When the GM has added an encounter, as a player you can add yourself to the combat tracker, assuming you have a token on the scene where the combat is activated. Click the die next to your character to roll for initiative.
 
-**Image Missing**
+![image2](https://user-images.githubusercontent.com/2079751/169414960-57758038-a4e2-44f7-8e0c-a3adc99166a0.png)
 
 During your turn, the combat tracker gets an extra button at the bottom, End Turn, which you can click to end your turn.
 
-**Image Missing**
+![image46](https://user-images.githubusercontent.com/2079751/169414920-7bd88803-9608-4422-ad82-2285269be4cb.png)
 
 # Macros
 Macros are made with JavaScript and there are a lot of good resources out there that can help you with that. I’ll give a quick example, though.
 
 Let’s say you’re a mechanic that picked up the Energy Shield mechanic trick. It takes your mechanic level and adds your int modifier as temp hp. 
 
-**Image Missing**
-
-**Image Missing**
+```js
+let playerActor = canvas.tokens.controlled[0].actor;
+let actorLevel = playerActor.data.data.classes.mechanic.levels;
+let actorIntMod = playerActor.data.data.abilities.int.mod;
+let energyShield = actorLevel + actorIntMod;
+playerActor.update({
+  data: {
+    attributes: {
+      hp: {
+        temp: energyShield
+      }
+    }
+  }
+});
+ChatMessage.create({
+  user: playerActor,
+  speaker: ChatMessage.getSpeaker({token: actor}),
+  content: `Activating Energy Shield. Beep-beep-boop.`
+});
+```
 
 It gets the target token (or, if you only have owner permission for one token, it gets that one), gets your mechanics level, gets your int mod. Updates the temp hp attribute. Then spit out a chat message.
 
 A very useful macro is the one that lets you change Actor Resource values with a single click. It’s a rather large block, grab it all.
 
-**Image Missing**
+```js
+/*
+Adds or Subracts 1 usage from a listed Starfinder resource.
+Change "TYPE" and "SUBTYPE" to those listed in the resource details, keeping " "
+    • SELECT A TOKEN FIRST
+    • Click to subtract
+    • Shift-Click to add
+    • Alt-Click to reset
+    • Ctrl-Click for minimum value
+    • Ctrl-Shift-Click for maximum
+*/
+(()=> {
+    if (!token)
+    {
+        return ui.notifications.error("Please select a token first");
+    }
 
-**Image Missing**
+    // Set the type and subtype of the resource
+    const resourceType = "solarian"; // e.g. solarian
+    const resourceSubtype = "stellarMode"; // e.g. stellarMode
 
-**Image Missing**
+    const resource = token.actor.getResource(resourceType, resourceSubtype);
+if (!resource)
+    {
+        return ui.notifications.error("Token does not have this resource available.");
+    }
+
+    const base = resource.data.data.base;
+    const min = resource.data.data.range.min;
+    const max = resource.data.data.range.max;
+
+
+    let newBase = base;
+    if (event.altKey)
+    {
+        // Reset
+        return token.actor.setResourceBaseValue(resourceType, resourceSubtype, 0);
+    }
+
+    if (event.ctrlKey)
+    {
+        if (event.shiftKey) {
+            // Maximum
+            return token.actor.setResourceBaseValue(resourceType, resourceSubtype, max);
+        } else {
+            // Minimum
+            return token.actor.setResourceBaseValue(resourceType, resourceSubtype, min);
+        }
+    }
+
+    if (event.shiftKey)
+    {
+        // Increment
+        if ((max || max === 0) && base >= max)
+        {
+            return ui.notifications.error(`${resource.name} already at the maximum value of ${Math.abs(max)} for resource`);
+        }
+
+        newBase = Math.min(base + 1, max);
+    }
+    else
+    {
+        // Decrement
+        if ((min || min === 0) && base <= min)
+        {
+            return ui.notifications.error(`${resource.name} already at the maximum value of ${Math.abs(min)} for resource`);
+        }
+
+        newBase = Math.max(base - 1, min);
+    }
+
+    return token.actor.setResourceBaseValue(resourceType, resourceSubtype, newBase);
+})();
+```
 
 # Modules
 Foundry VTT is easily modifiable through modules, which are community-made addons/plugins. Some of them are specific to certain game systems, some of them are system agnostic.
 
 I’ll list a few examples of modules that might make a difference for you as a player. Some of the modules come with settings for you as a player, which you can access from the Sidebar, Game Settings, Configure Settings, Module Settings.
 
-**Image Missing**
+![image15](https://user-images.githubusercontent.com/2079751/169414986-48d3dd6b-4bb6-4c01-8dfd-715850d46584.png)
 
 ## Dice So Nice!
 Adds rolling 3d Dice. As a player, change color, sounds and feel of the dice.
@@ -449,7 +535,7 @@ If a player moves when it’s not their turn, this mod can either prevent moveme
 ## Token Action Hud
 Adds buttons for actions that you’d otherwise need to access your character sheet to do. Want to make a reflex saving throw? Hover over Saves and click Reflex. Want to attack with a weapon? Hover over Equipment, choose your weapon and it’ll get posted to the chat as if you’d clicked the icon, and can roll attack/damage from there. Want to roll a specific skill? Hover over Skills and click the one you want. Default location is at the top of the screen, but it can be moved to where you want it.
 
-**Image Missing**
+![image38](https://user-images.githubusercontent.com/2079751/169414911-60dad6aa-cbd3-455c-a32d-ba221c7aeca3.png)
 
 ## Alternative Rotation
 Normally you rotate a token by pressing SHIFT and clicking the arrow keys or scrolling the mouse wheel. Alternative Rotation allows for a smoother rotation by holding shift and dragging from a token towards the direction you want to face. Depending on how the GM has set up vision, it might be necessary to turn to see things, and this module makes that smoother.
@@ -472,33 +558,33 @@ Step 1: Get the map from the PDF. I use Adobe Acrobat Reader for it, click the i
 
 Step 2: Open the map image file in Map Align. Zoom in on the map in the top left corner, where you have a clear grid square. 
 
-**Image Missing**
+![image34](https://user-images.githubusercontent.com/2079751/169414907-f531e243-cfac-4a11-8378-6cb89687662a.png)
 
 Click the _Draw new grid_ with the mouse button.
 
-**Image Missing**
+![image16](https://user-images.githubusercontent.com/2079751/169414989-4135cccf-8f48-4c61-9d93-3b1777d6b67a.png)
 
 Draw the box as close as you can to the grid. The closer you get it, the easier it is to align in the next step.
 
-**Image Missing**
+![image6](https://user-images.githubusercontent.com/2079751/169414967-e6531d3e-feb3-4560-b657-85efcb470ca5.png)
 
 Once that’s done, the red grid overlay should line up quite well with the map grid, but not quite right. Check the bottom right corner of the map. 
 
-**Image Missing**
+![image17](https://user-images.githubusercontent.com/2079751/169414990-e2eb32d3-f5af-4049-bd80-c818feed04ae.png)
 
 As you can see, height is good, but width isn’t right. Increase and decrease the tile width by 1/8 until you get it as close as you can for a square close to the bottom right corner. If it’s still not quite right, click the 1/6 once and then try again with 1/8. 
 
-**Image Missing**
+![image29](https://user-images.githubusercontent.com/2079751/169414897-9c4d81bd-73c0-43d4-b5dd-0833cdad5b1c.png)
 
 Because we started with the top left corner, and then aligned it with the bottom right corner, we shouldn’t have to do more adjustments. For some maps, there’s no grid square you can see in the corner - most commonly for starship maps - and you’ll have to use something closer to the middle. It gets more difficult and you’ll have to check the different areas of the map as you change the tile width or tile height. 
 
-**Image Missing**
+![image30](https://user-images.githubusercontent.com/2079751/169414898-3d96de1f-167c-4568-9fc7-7f8252bf4de8.png)
 
 Save the map, and you now have a grid that is easily aligned in Foundry. 
 
 Step 3: Upscaling. Map Align doesn’t do so well on image quality. A solution is to upscale the image. It’s entirely optional, but if it’s a map with lots of details I personally think it’s worth it. For this example, I used https://bigjpg.com/ (and lots of yelling ENHANCE! at my monitor). I haven’t done comparisons on the different available upscaling sources, but I think this one suits my purposes. It has a few different settings, is free, and lets you do more than one image. It’s difficult to show a fair comparison in this document, since the format used to show the comparison will make a difference. The differences are clearer than the example shown, but for the purposes of giving you an indication of what it might look like, it works.
 
-**Image Missing**
+![image32](https://user-images.githubusercontent.com/2079751/169414901-5a2b7419-d70d-42af-8105-90da96c76b61.png)
 
 Original (size: 3.13MB): You can see Paizo’s terrible grid in action.
 
@@ -514,12 +600,11 @@ Upscaled converted to webp (size: 900KB: The upscaled photo maximum noise, expor
 
 Step 4: Load it into Foundry, as per Foundry’s own guide. The image file from Map Align will tell you the grid size. Default is 70, so if you set it to that when making the scene, it should be aligned right away. Occasionally, the upscaling will change the grid size. This example map I used gave me four Foundry grids per map grid. So I set the grid size in configuration to double the default size (140), and the grid was perfectly aligned. 
 
-
-**Image Missing**
+![image45](https://user-images.githubusercontent.com/2079751/169414919-d3941440-43a5-4c31-a6be-649f623be6fa.png)
 
 You can use the module Grid Scale Menu to make aligning grids easier if they’re the right size, but not exactly aligned. 
 
-**Image Missing**
+![image20](https://user-images.githubusercontent.com/2079751/169414992-cb9c3557-ce9c-47ca-af04-cf0825a922f2.png)
 
 When the module is active, click the wrench and then the ruler. Click as close to a corner of the map grid as you can, and then choose the other ruler and do the same thing. 
 
@@ -532,7 +617,7 @@ Three words: Starfinder Statblock Parser. It is, by far, the best module for the
 
 Once the Starfinder Statblock Parser is running, under the Actors Directory you have a new button at the bottom. 
 
-**Image Missing**
+![image4](https://user-images.githubusercontent.com/2079751/169414965-1ec33d1d-48f8-49c6-af16-d754a475b23f.png)
 
 Copy a statblock (from a PDF, aonsrd.com, or one made by the monster builder on sfrpgtools.com). Click the Parse Statblock button, and paste it into the dialog that pops out. Click Ok, and it’ll make the NPC for you. Yes, it really is as easy as that. 
 
@@ -540,13 +625,13 @@ Note: Some things will disrupt the parsing. If an item is specified as coming fr
 
 When you parse a statblock, the NPC will have a loot bag under its Inventory. 
 
-**Image Missing**
+![image25](https://user-images.githubusercontent.com/2079751/169414889-93b75539-a5df-422e-b032-8f289929af05.png)
 
 If you want to let your players loot the enemy, all you have to do is drag that bag to the map scene/canvas. The players can then double-click it on the map and get a “loot sheet”, from which they can take the items by dragging it to their inventory.
 
 It’s important to note that the NPC attack bonus and damage comes from the weapons. Looking at the Underwater Tactical Spear. 
 
-**Image Missing**
+![image64](https://user-images.githubusercontent.com/2079751/169414957-6857570f-a987-44a3-9469-85324d5d1fdf.png)
 
 If you give a player the weapon that isn’t in the loot bag, or if you give a player a weapon from an NPC in Alien Archives that doesn’t have a loot bag, they will also get the bonus to attack rolls and the NPC’s damage bonus. You don’t want that.
 (Work in progress - more to come)
