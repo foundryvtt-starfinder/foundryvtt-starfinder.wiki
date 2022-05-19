@@ -28,21 +28,21 @@ The sidebar tab and layer controls are important and it’s recommended you get 
 Any button on the sidebar tab can be popped out by right-clicking it. So if you want to see the Chat and the Combat Tracker at the same time, right-click one of them.
 
 ## Measuring distance and area
-**Image Missing**
+![image7](https://user-images.githubusercontent.com/2079751/169414969-4724c6b1-5cd3-4b4d-b07c-eecff044505b.jpg)
 
 To measure the distance between two points, either use the Measure Distance tool, or CTRL and drag. To create a waypoint for drag distance, hold CTRL and left-click where you want the waypoint (e.g. where you’re making a turn). To undo the last waypoint, right-click. The first number on the end point shows the distance from the last waypoint, the second number shows the total distance of the path. 
 
 If you start by CTRL and drag from your token, you can click space to make your character move across the selected path.
 To measure an area, choose the shape you want from Measurement Controls, then click and drag from the source point. 
 
-**Image Missing**
+![image35](https://user-images.githubusercontent.com/2079751/169414909-4ef98b5b-0f0a-48e4-8983-d4c6b2e88ea9.jpg)
 
 To delete a measuring point, hover over the point with the mouse cursor and press delete or backspace.
 
 How the measuring tools work can change depending on which game system is being used.
 
 # SFRPG character sheet in Foundry
-**Image Missing**
+![image58](https://user-images.githubusercontent.com/2079751/169414941-960392ad-f059-4776-b5ac-2de906b39ef5.jpg)
 
 ## Sheet components
 The sheet consists of six pages. Attributes, Inventory, Features, Spellbook, Modifiers, Biography.
@@ -62,21 +62,21 @@ Biography is a page with a text editor where you can write whatever you want. No
 ### Attributes page
 HP/SP/AC/Speed
 
-**Image Missing**
+![image23](https://user-images.githubusercontent.com/2079751/169414998-5e614278-b47d-43b4-9e0e-5ec4443acb98.png)
 
 You can manually edit current Hit Points and Stamina. If you want to take a short or long rest, press the corresponding buttons under EAC/KAC. Short rest automatically consumes a resolve point and gives you max SP. Long rest automatically recharges your spell slots, resolve points, stamina and 1HP per character level.
 
 ### Ability score
 To change ability score, change the value in the bottom right corner of the ability score.
 
-**Image Missing**
+![image26](https://user-images.githubusercontent.com/2079751/169414891-0e02ee9a-ccef-4562-9166-2d2e6108bc29.png)
 
 The number in the bottom left shows the ability score modifier. You can add ability damage, penalty and drain in the boxes above the ability score name.
 
 ### Skills
 To change ranks in a skill, edit skill’s Ranks column. It automatically caps your ranks to your character level, and tells you how many skill ranks you have. If the Skill Ranks shows the incorrect amount (e.g. if you’re a human with additional skills), check the [custom modifiers](https://docs.google.com/document/d/1b46l_RUvwu1XsSloSG0LFnMHnQ_o7qC4qWYZSLs77NY/edit#heading=h.gajayzsnytpu) section.
 
-**Image Missing**
+![image22](https://user-images.githubusercontent.com/2079751/169414996-01317471-7a09-4a03-993f-c2d231c724a3.png)
 
 Check mark before the skill’s name indicates whether it’s a class skill.<br/>
 Asterisk after the skill’s name indicates whether it’s affected by armor check penalties.<br/>
@@ -86,12 +86,12 @@ To edit a skill’s properties, right-click the skill. Besides changing class sk
 
 Saves, Initiative, CMD, BAB, Resolve
 
-**Image Missing**
+![image48](https://user-images.githubusercontent.com/2079751/169414923-fa7b8a4a-e938-4a6a-98c3-f3b7f746ce82.png)
 
 You can manually add modifiers by entering them in the misc window, as well as modify your current resolve points.
 
 ### Misc information
-**Image Missing**
+![image36](https://user-images.githubusercontent.com/2079751/169414910-a938ad7c-aabb-4678-8ee8-9f4d4b2b07a4.png)
 
 You can manually enter information for all rows, either by clicking the number or the edit button on the far right side. None of the information is used to automatically calculate anything.
 
