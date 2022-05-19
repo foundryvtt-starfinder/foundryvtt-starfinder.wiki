@@ -1,11 +1,11 @@
 Welcome to the Starfinder system wiki!
 
-* [Readme](../../)
-* [FAQ](../FAQ)
-* [New GM's and Players Guide](../New-GM's-and-Players-Guide)
-* [Release Notes](../../releases)
-* [Issues](../../issues)
-* [Contributing](../../blob/development/CONTRIBUTING.md)
+* [Readme](../)
+* [FAQ](FAQ)
+* [New GM's and Players Guide](New-GM's-and-Players-Guide)
+* [Release Notes](../releases)
+* [Issues](../issues)
+* [Contributing](../blob/development/CONTRIBUTING.md)
 
 <!-- 
 TODO
