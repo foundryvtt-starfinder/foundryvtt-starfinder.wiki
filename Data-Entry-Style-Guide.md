@@ -86,6 +86,10 @@ Class features are relatively straightforward, as they mainly consist of the fea
 
 ## Spells
 * **If a spell "functions as another", copy/paste that spell's text into the initial spell's description**. Include this under a `<h1>` heading, and set the heading text as a compendium link to the spell.
+
+![image](https://user-images.githubusercontent.com/77904738/169629856-f84ebfd9-9a2c-483e-a45b-b66deedd56df.png)
+
+
 * **Variable level spell options are in bold**.
 
 ![image](https://user-images.githubusercontent.com/77904738/169629308-fc5c70d0-deb2-4ad4-987f-34c178c2937a.png)
