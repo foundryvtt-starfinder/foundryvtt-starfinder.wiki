@@ -12,14 +12,14 @@ The following are a few things to assist you in data entry.
 
 # Data Entry Principles
 * **Single-space descriptions for feats, abilities, spells, etc.** Double-spaced text can cause messy HTML. Text from Archives of Nethys may be double-spaced, so ensure you single-space it before pushing it to the system. In other words, a line should be wrapped in a `<p>` tag.
+* **Stick to the source material, even if there's an error**. <u>This includes bolding, italics, underlines etc.</u> However, as described below, you can alter formatting if you believe it to be beneficial, but do not alter the actual text of an item, even if there's an indisputable typo. The exception to this is compendium links. The labels of compendium links don't have to follow the exact original text. For example, if you had `you must have the trick attack class feature`, you could insert the compendium link as `you must have the @Compendium[blah blah]{Trick Attack (Ex) class feature`.
+   * This also means leave in page references.
 * **Only add a compendium link the first time something is mentioned.**  For example, in the following: `On a success, the target is staggered for 1 round. On a failure, the target is staggered for a minute.`, you'd only add a compendium link for the first `staggered`.
 * **Any notes about system functionality should be in italics**. For example, if a feature requires a choice by the user, you may add "*You can select the affected skill by changing the Specific Effected Value in the modifiers tab*".
 
 ![image](https://user-images.githubusercontent.com/77904738/169626310-5feca384-f799-4081-9f1f-92e627901857.png)
 
 * **Source formatting is in the format `[book acronym] pg. [page number]`.** This is outlined in Contributing.md.
-* **Stick to the source material, even if there's an error**. As described below, you can alter formatting if you believe it to be beneficial, but do not alter the actual text of an item, even if there's an indisputable typo. The exception to this is compendium links. The labels of compendium links don't have to follow the exact original text. For example, if you had `you must have the trick attack class feature`, you could insert the compendium link as `you must have the @Compendium[blah blah]{Trick Attack (Ex) class feature`.
-   * This also means leave in page references.
 * **Set images when you can, but it's not essential**. You can use any image included with Foundry (mainly the `icons` folder), or anything within the system (`systems/sfrpg/icons`).
 
 # Modifiers
