@@ -117,6 +117,6 @@ Class features are relatively straightforward, as they mainly consist of the fea
 
 ## Archetypes
 * **"Prequequisites" and "Alternate Class Features" use `<h1>` headings.**
-* **Ability names use `<h2>`, and are in the format `[Ability Name - ([Ordinal Level])`.
-* **Some Archetypes may have more headings, in which case use `<h3>` and deeper as appropriate. See Battle Leader for an example.
+* **Ability names use `<h2>`, and are in the format `[Ability Name - ([Ordinal Level])`.**
+* **Some Archetypes may have more headings, in which case use `<h3>` and deeper as appropriate.** See Battle Leader for an example.
 * **Similar to themes, you don't need to add modifiers for Archetypes**. Unless you're feeling particularly clever and want to use lookupRange to have a modifier come online at a specific level 🤷‍♂️.
