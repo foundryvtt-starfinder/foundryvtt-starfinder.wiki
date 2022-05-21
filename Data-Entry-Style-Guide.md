@@ -94,7 +94,7 @@ Class features are relatively straightforward, as they mainly consist of the fea
 
 ![image](https://user-images.githubusercontent.com/77904738/169629856-f84ebfd9-9a2c-483e-a45b-b66deedd56df.png)
 
-
+* **Alternate versions of spells have their specific word at the end** For example, `Mystic Cure, Mass`.
 * **Variable level spell options are in bold**.
 
 ![image](https://user-images.githubusercontent.com/77904738/169629308-fc5c70d0-deb2-4ad4-987f-34c178c2937a.png)
@@ -120,3 +120,29 @@ Class features are relatively straightforward, as they mainly consist of the fea
 * **Ability names use `<h2>`, and are in the format `[Ability Name - ([Ordinal Level])`.**
 * **Some Archetypes may have more headings, in which case use `<h3>` and deeper as appropriate.** See Battle Leader for an example.
 * **Similar to themes, you don't need to add modifiers for Archetypes**. Unless you're feeling particularly clever and want to use lookupRange to have a modifier come online at a specific level 🤷‍♂️.
+
+## Equipment
+While there are many categories of equipment, they all mostly follow the same set of fundamental guidelines.
+* **Equipment names capitalize the first word of the name**. For example, `Skyfire armor, pinion`.
+* **The "rank" of a piece of equipment is appended to the end of an item after a comma**. For example... `Skyfire armor, pinion` ;).
+* **Leave the Proficient box unchecked**. Proficiency is automatically checked when adding an item to the character sheet.
+* **Set Identified to checked**.
+* **Unless you have a reason to, set quantity and pack size to 1**. Such a reason would be if you're adding ammunition, for example.
+* **It's the default, but just so you know, set size and Dex mod to Medium and -5**. Of course, unless you're entering an item that specifies something different.
+### Ammunition
+TBD
+### Augmentations
+* **The mark of the augmentation functions in place of the rank in its name**. E.g `Vampire voice, Mk 5`
+    * Mark is done as `Mk`.
+* **If an augmentation has a table to show its function on different marks, include that table, in full, on all marks**. Make sure to clean up the styling on it if copying from AoN.
+* **Set Bulk to -**.
+### Consumables
+* **Set the activation cost to the correct action type for activating the item**. Usually 1 Standard Action.
+* **Set limited uses to 1 of 1 charges**. While I don't know of any, some items may have a greater number of charges; adjust accordingly.
+* **Tick consume on use and destroy on empty**.
+* **Set Action Type as appropriate**. Will usually end up being Healing or Saving Throw. Set them as described in class features.
+### Containers
+* *Tick "Contained items are counted towards character wealth**.
+* **Add a storage section and set its max capacity**. Usually going to be a value in bulk for containers. E.g the Null-Space Chamber is set to Bulk and 25.
+* **Set Accepted Item Types to include everything except Spells, Vehicle Attacks & Systems**. Most are set by default.
+* **Tick "Contained items affect encumbrance"**. Unless you're dealing with an item that says otherwise, such as the Null-Space Chamber.
