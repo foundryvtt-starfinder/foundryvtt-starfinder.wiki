@@ -24,10 +24,10 @@ The following are a few things to assist you in data entry.
 
 # Modifiers
 Modifiers are a fundamental element of data entry. You should try to add modifiers wherever possible. 
-* **The name of the modifier should be the name of the ability**. If an ability grants multiple modifiers to different attributes, append them with what they affect. For example, you may name the modifiers of a feature that granted 2 modifiers `[Feature name] - [Affected Attrbiute]`
+* **The name of the modifier should be the name of the ability**. If an ability grants multiple modifiers to different attributes, append them with what they affect. For example, you may name the modifiers of a feature that granted 2 modifiers `[Feature name] - [Affected Attrbiute]` (slightly different for situational modifiers, see below).
 * **Source should be the name of the ability.**
 * **Notes should be the ability's text that describes this modifier**. You *can* alter this text slightly to focus only focus on that modifier.
-* **If a modifier is constant, set it as a constant modifier. If it's conditional, set it as a situational modifier.** For example, [Weapon Focus](https://www.aonsrd.com/FeatDisplay.aspx?ItemName=Weapon%20Focus) is a constant modifier to a specific weapon type, while something like [Without a Trace](https://www.aonsrd.com/OpExploits.aspx?ItemName=Without%20a%20Trace) is conditional to an opposed skill check.
+* **If a modifier is constant, set it as a constant modifier. If it's conditional, set it as a situational modifier.** For example, [Weapon Focus](https://www.aonsrd.com/FeatDisplay.aspx?ItemName=Weapon%20Focus) is a constant modifier to a specific weapon type, while something like [Without a Trace](https://www.aonsrd.com/OpExploits.aspx?ItemName=Without%20a%20Trace) is conditional to an opposed skill check. Also, for situational modifiers, you may wish to append the condition to the Modifier Name, something like `[Ability Name] - Survival to Track`.
 
 ## Modifier Formulas
 Modifiers accept 3 fundamental types of value.
@@ -86,7 +86,7 @@ Class features are relatively straightforward, as they mainly consist of the fea
 ## Feats
 * **Separate the flavour text and rules text with a `<hr />`**. This can be done with the horizontal line button in the text editor. Prerequisites also go above the line, below the flavour text.
 * **Leave requirements blank**. Prerequisites are to be listed within the feat text as above.
-* **Bold "Benefit:" and "Normal:"**. Each entry has its own line/`<p>.`
+* **Bold "Benefit:" and "Normal:"**. Each entry has its own line/`<p>`.
 * **Set action types/Save DCs/targets/durations etc. as you would a [class feature](https://github.com/wildj79/foundryvtt-starfinder/wiki/_new#class-features).**
 
 ## Spells
@@ -104,4 +104,19 @@ Class features are relatively straightforward, as they mainly consist of the fea
     * Set the save type and descriptor accordingly, but leave the DC calculation blank, as the system automatically calculates DCs.
 * **If a spell has multiple pools of damage, add them as separate damage sections**. E.g If a spell does 2d8 acid damage and 2d8 fire damage, add those as two separate damage sections, named accordingly. You don't need to name damage sections if there's only one section.
 
+## Races
+* **Racial trait titles, as well as "Size and Type" and "Vital Stats" use `<h2>`, headigns within the flavour text like "Adventurers" use `<h3>`**.
+* **Include modifiers for all core racial traits; you don't need to add modifiers for alternate racial traits**. At some point, we may move to an approach where racial traits are itemized, but that's purely hypothetical.
+* **Alternate Ability Adjustments are entered as a separate item, identical to the main race item, except with differing ability adjustments.** Name the separate item as follows `[Race] ([Subrace])`. Additionally, add Alternate Ability Adjustments as a `<h1>` heading, and put the details of this subrace there with a `<h2>` heading.
 
+![image](https://user-images.githubusercontent.com/77904738/169631669-a117aa86-6141-4534-9d43-8f43e4cf258a.png)
+
+## Themes 
+* **Theme Abilities use `<h2>` headings.** Headings use the format `[Ability Name] ([Ordinal Level])`.
+* **Because abilities aren't itemized, you don't need to add modifiers for them.** Additionally, the 1st level ability is automated, so long as you set the theme ability and skill in the details tab.
+
+## Archetypes
+* **"Prequequisites" and "Alternate Class Features" use `<h1>` headings.**
+* **Ability names use `<h2>`, and are in the format `[Ability Name - ([Ordinal Level])`.
+* **Some Archetypes may have more headings, in which case use `<h3>` and deeper as appropriate. See Battle Leader for an example.
+* **Similar to themes, you don't need to add modifiers for Archetypes**. Unless you're feeling particularly clever and want to use lookupRange to have a modifier come online at a specific level 🤷‍♂️.
