@@ -66,12 +66,12 @@ Class features are relatively straightforward, as they mainly consist of the fea
 ![image](https://user-images.githubusercontent.com/77904738/169626204-77e1025f-a02d-41d5-8d81-a18260923548.png)
 
 * **If the feature takes an action, set the activation cost accordingly**. For example, [Get 'Em](https://www.aonsrd.com/Improvisations.aspx?ItemName=Get%20%27Em) takes a Move Action, and is set accordingly. Remember to set it to **1** of the relevant action.
-* **If the feature has a target/duration, set them accordingly**. This requires a bit of interpretation on your part. Usually copy/pasting a relevant chunk of text into the duration/target box will do.
+* **If the feature has a target/duration, set them accordingly**. This requires a bit of interpretation on your part. Usually, copy/pasting a relevant chunk of text into the duration/target box will do.
 * **If the feature has a saving throw, set the DC in the details tab using roll syntax**. For example, say you're entering an Envoy Improvization with a Will save. In the details tab, set Action Type to Saving Throw, then at the bottom, set the saving throw type and descriptor (normally negates for a class feature). The DC for a class feature is usually `10 + half your level in the class + your key ability mod`, so for our Envoy Improvisation, the DC would be `10 + floor(@classes.envoy.levels/2) + @abilities.cha.mod`. You can easily adjust that formula by replacing the class name or the ability score. Ensure Ability Modifier is blank.
 
 ![image](https://user-images.githubusercontent.com/77904738/169628583-7077de37-1e92-4890-87c7-92b0d4d7d314.png)
 
-* **Set Requirements to the minimum level required**. For a standard class feature, this is the level at which the feature is granted. For something like an Envoy Improvization, this is the minimum level required to take it. For example, Get 'Em has "2nd Level". This is done in ordinal form, e.g "3rd Level" or "17th Level"
+* **Set Requirements to the minimum level required**. For a standard class feature, this is the level at which the feature is granted. For something like an Envoy Improvization, this is the minimum level required to take it. For example, Get 'Em has "2nd Level". This is done in ordinal form, e.g "3rd Level" or "17th Level" as opposed to something like "Level 7".
 * **Feature names use Title Case and include the ability type**. E.g `Trick Attack (Ex)` or `Spell Cache (Su)`.
 ### Alternate Class Features
 * **The "This alters/replaces..." line is bolded and on a new line.**
