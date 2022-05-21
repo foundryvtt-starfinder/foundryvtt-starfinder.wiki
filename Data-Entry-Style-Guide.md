@@ -73,6 +73,11 @@ Class features are relatively straightforward, as they mainly consist of the fea
 
 * **Set Requirements to the minimum level required**. For a standard class feature, this is the level at which the feature is granted. For something like an Envoy Improvization, this is the minimum level required to take it. For example, Get 'Em has "2nd Level". This is done in ordinal form, e.g "3rd Level" or "17th Level" as opposed to something like "Level 7".
 * **Feature names use Title Case and include the ability type**. E.g `Trick Attack (Ex)` or `Spell Cache (Su)`.
+* **For class features such as Envoy Improvizations, remember to add a compendium link to the new item in the main class feature's list.**
+
+![image](https://user-images.githubusercontent.com/77904738/169630696-a8cbe043-f68a-4d37-9967-eaaa7fb86dcb.png)
+![image](https://user-images.githubusercontent.com/77904738/169630690-24006a83-fbe6-47bb-93a8-fe1c6edaa395.png)
+
 ### Alternate Class Features
 * **The "This alters/replaces..." line is bolded and on a new line.**
 
