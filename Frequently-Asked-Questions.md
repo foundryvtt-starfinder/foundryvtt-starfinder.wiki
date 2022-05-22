@@ -56,3 +56,9 @@ Thanks for your interest! Check out [Contributing.md](https://github.com/wildj79
 
 Alternatively, if you're doing data entry, you can quickly make changes/make new items on the [Data Entry World](https://sf-data-entry.duckdns.org/join), allowing you to bypass Git. More information on that can be found on the server's world description.
 </details>
+
+<details>
+<summary><h2>Is there a PDF import module similar to PDF to Foundry for this system?</h2></summary>
+
+There are no adventure import modules available for the Starfinder system at this time.
+</details>
