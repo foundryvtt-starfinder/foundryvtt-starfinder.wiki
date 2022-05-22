@@ -48,3 +48,11 @@ Recent events within the community have forced system developers to double check
 
 Images must be either freely available in the public domain or licensed under a liberal copyright license like Creative Commons. Any image submissions must include a file that lists what images are covered by what license. Any images that are not properly attributed will be rejected.
 </details>
+
+<details>
+<summary><h2>How can I contribute to the system?</h2></summary>
+
+Thanks for your interest! Check out [Contributing.md](https://github.com/wildj79/foundryvtt-starfinder/blob/development/CONTRIBUTING.md) for information on how to get set up with Git. Additionally, if you're looking to do data entry, check out the [Data Entry Style Guide](https://github.com/wildj79/foundryvtt-starfinder/wiki/Data-Entry-Style-Guide) for guidelines on how to input data.
+
+Alternatively, if you're doing data entry, you can quickly make changes/make new items on the [Data Entry World](https://sf-data-entry.duckdns.org/join), allowing you to bypass Git. More information on that can be found on the server's world description.
+</details>
