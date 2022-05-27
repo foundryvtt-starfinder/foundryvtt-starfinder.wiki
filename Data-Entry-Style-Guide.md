@@ -26,7 +26,7 @@ The following are a few things to assist you in data entry.
 Modifiers are a fundamental element of data entry. You should try to add modifiers wherever possible. 
 * **The name of the modifier should be the name of the ability**. If an ability grants multiple modifiers to different attributes, append them with what they affect. For example, you may name the modifiers of a feature that granted 2 modifiers `[Feature name] - [Affected Attrbiute]` (slightly different for situational modifiers, see below).
 * **Source should be the name of the ability.**
-* **Notes should be the ability's text that describes this modifier**. You *can* alter this text slightly to focus only focus on that modifier.
+* **Notes should be the ability's text that describes this modifier**. You *can* alter this text slightly to only focus on that modifier.
 * **If a modifier is constant, set it as a constant modifier. If it's conditional, set it as a situational modifier.** For example, [Weapon Focus](https://www.aonsrd.com/FeatDisplay.aspx?ItemName=Weapon%20Focus) is a constant modifier to a specific weapon type, while something like [Without a Trace](https://www.aonsrd.com/OpExploits.aspx?ItemName=Without%20a%20Trace) is conditional to an opposed skill check. Also, for situational modifiers, you may wish to append the condition to the Modifier Name, something like `[Ability Name] - Survival to Track`.
 
 ## Modifier Formulas
