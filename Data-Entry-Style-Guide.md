@@ -142,7 +142,7 @@ TBD
 * **Tick consume on use and destroy on empty**.
 * **Set Action Type as appropriate**. Will usually end up being Healing or Saving Throw. Set them as described in class features.
 ### Containers
-* *Tick "Contained items are counted towards character wealth**.
+* **Tick "Contained items are counted towards character wealth"**.
 * **Add a storage section and set its max capacity**. Usually going to be a value in bulk for containers. E.g the Null-Space Chamber is set to Bulk and 25.
 * **Set Accepted Item Types to include everything except Spells, Vehicle Attacks & Systems**. Most are set by default.
 * **Tick "Contained items affect encumbrance"**. Unless you're dealing with an item that says otherwise, such as the Null-Space Chamber.
