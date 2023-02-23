@@ -76,4 +76,4 @@ E.g `@Browser<type:equipment|filters:{"equipmentTypes":"weapon","weaponTypes":"s
 
 #### Augmentations
 
-* `augmentationTypes` takes the type of augmentations. Valid types are `"cybernetic"`, `"biotech"`, `"magitech"`, `"necrograft"`, `"personal"`
+* `augmentationTypes` takes the type of augmentations. Valid types are `"cybernetic"`, `"biotech"`, `"magitech"`, `"necrograft"`, `"personal"`, `speciesGraft`
