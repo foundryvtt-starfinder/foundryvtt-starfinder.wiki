@@ -35,7 +35,7 @@ E.g `@Browser<type:alien>`, `@Browser<type:starship>`, `@Browser<type:equipment|
 - NOTE: The alien browser currently does not support filters.
 ```
 
-Most filters will take a string for a single filter type, or an array of strings for multiple types. (Including a single filter type in an array still works too)
+Most filters will take a string for a single filter type, or an array of strings for multiple types. (Including a single filter type in an array still works too). Valid options for each filter type can be found in `config.js`.
 
 Every browser takes the `"search"` filter. `"search"` takes a string, and is used to search for items directly by name.
 
