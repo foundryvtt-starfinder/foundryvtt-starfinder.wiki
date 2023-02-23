@@ -43,8 +43,10 @@ The full details of each field can be found on the KB article above, but the one
 In the flags object, you can see a `sf-mapping` object. The name of that object must match your module's `id` (which must match the folder name). Inside that object, we have the `sfrpg-art` field. This is the file path to our mapping file, which we shall create in the next step.
 
 ```diff
-+ Note: the `sfrpg-art` field is typically a file path, you can include your mapping directly on it in an object like so:
++ Note: while the `sfrpg-art` field is typically a file path, 
++ you can include your mapping directly in it as an object like so:
 ```
+
 ```json
   "flags": {
     "sf-mapping": {
