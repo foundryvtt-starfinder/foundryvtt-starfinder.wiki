@@ -9,7 +9,7 @@ E.g `@Check[type:life-science]`, `@Check[type:reflex]`, `@Check[type:dexterity]`
 
 The `type` argument accepts the name of any skill, save, or ability (skills of multiple words are separated by hyphens, see `life-science` above).
 
-In the future, a `dc` argument will be introduced, which can take any number.
+In the future, a `dc` argument will be introduced, which can take positive integer.
 
 # `@Icon`
 E.g `@Icon[type:graviton]`, `@Icon[type:photon]`, `@Check[type:sense-dependent]`
