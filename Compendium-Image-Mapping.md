@@ -57,7 +57,8 @@ In the flags object, you can see a `sf-mapping` object. The name of that object 
   }
 ```
 # Step 2: Creating a mapping
-The easiest way to explain how to create a mapping file, is to show you an example, and then what each field means.
+For your mapping file, create a new file in the root of your module folder, and name it `sf-mapping.json`. (The name doesn't actually matter, that's just what this guide is using as an example)
+The easiest way to explain the contents of a mapping file, is to show you an example, and then to explain what each field means.
 ```json
 {
   "alien-archives": {
