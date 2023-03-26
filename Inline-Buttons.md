@@ -20,9 +20,9 @@ The `type` argument accepts `graviton`, `photon`, `sense-dependent`, `language-d
 
 # `@Browser`
 ```diff
-- NOTE: @Browser uses <> instead of []
+- NOTE: @Browser uses () instead of []
 ```
-E.g `@Browser<type:alien>`, `@Browser<type:starship>`, `@Browser<type:equipment|filters:{"equipmentTypes":"weapon","weaponTypes":"smallA","weaponCategories":"cryo","search":"Big Gun"}>`
+E.g `@Browser(type:alien)`, `@Browser(type:starship)`, `@Browser(type:equipment|filters:{"equipmentTypes":"weapon","weaponTypes":"smallA","weaponCategories":"cryo","search":"Big Gun"})`
 
 `@Browser` opens the specified compendium browser, optionally with predefined filters.
 
@@ -40,7 +40,7 @@ Most filters will take a string for a single filter type, or an array of strings
 Every browser takes the `"search"` filter. `"search"` takes a string, and is used to search for items directly by name.
 
 ### Starship
-E.g ` @Browser<type:starship|filters:{"starshipComponentTypes":["starshipWeapon"], "starshipWeaponTypes":"ecm","starshipWeaponClass":"heavy"}>`
+E.g ` @Browser(type:starship|filters:{"starshipComponentTypes":["starshipWeapon"], "starshipWeaponTypes":"ecm","starshipWeaponClass":"heavy"})`
 
 * `"starshipComponentTypes"` takes the starship component types. These take the form of `starship{TypeName}`, e.g `starshipWeapon`, `starshipThruster`, `starshipExpansionBay`.
 
@@ -51,7 +51,7 @@ E.g ` @Browser<type:starship|filters:{"starshipComponentTypes":["starshipWeapon"
 * `"starshipWeaponClass"` takes the class of weapon Valid options are `light`, `heavy`, `capital`, `spinal`.
 
 ### Spell
-E.g `@Browser<type:spell|filters:{"classes":["mystic","technomancer"],"levels":[0,1,2],"schools":"conjuration"}>{Some cool spells}`
+E.g `@Browser(type:spell|filters:{"classes":["mystic","technomancer"],"levels":[0,1,2],"schools":"conjuration"}){Some cool spells}`
 
 * `"classes"` takes the name of a class, and filters depending if the spell is on that class's spell list. Valid options are `technomancer`, `mystic`, `precog`, `witchwarper`
 
@@ -60,7 +60,7 @@ E.g `@Browser<type:spell|filters:{"classes":["mystic","technomancer"],"levels":[
 * `schools` takes the lowercase name for the school of magic to filter by. E.g `"conjuration"`, `"abjuration"` `"evocation"`
 
 ### Equipment
-E.g `@Browser<type:equipment|filters:{"equipmentTypes":"weapon","weaponTypes":"smallA","weaponCategories":"flame","search":"Big Gun"}>`
+E.g `@Browser(type:equipment|filters:{"equipmentTypes":"weapon","weaponTypes":"smallA","weaponCategories":"flame","search":"Big Gun"})`
 
 * `equipmentTypes` takes the type of equipment to filter by. Valid types are `"ammunition"`, `"augmentation"`, `"consumable"`, `"container"`, `"equipment"`, `"fusion"`, `"goods"`, `"hybrid"`, `"magic"`, `"shield"`, `"technological"`, `"upgrade"`, `"weapon"`, `"weaponAccessory"`
 
