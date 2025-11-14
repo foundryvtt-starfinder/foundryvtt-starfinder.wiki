@@ -11,28 +11,29 @@ If you’re joining a game for a one-shot or just a few sessions, at a minimum w
 It might also be worth glancing over the [Modules](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#modules) section to see what modules can do and how they might change some of the things in this guide.
 
 # Foundry Basics
+
 ## What is Foundry?
 
-Foundry is a self-hosted VTT that requires a one-time purchase by only one of the players. The hosting player provides login address, username and password. There’s no need to register or create an account if you’re joining a hosted game. A game can either be hosted locally or on a cloud service, but that doesn’t matter to a player joining a game. Foundry offers a lot of customization through modules (plugins / addons) that can change both flavor and behavior of the platform.
+Foundry is a self-hosted VTT that requires a one-time purchase by only one of the players. The hosting player provides login address, username and password. There’s no need to register or create an account if you’re joining a hosted game. A game can either be hosted locally or on a cloud service, but that doesn’t matter to a player joining a game. Foundry offers a wide variety of game systems and a lot of customization through modules (plugins / addons) that can change both flavor and behavior of the platform.
 
 What Foundry does for a player (may vary depending on the GM’s settings):
-* Shows a scene, customizable with grid, audio, dynamic lighting, fog of war and walls.
-* Allows players to control a token and access journal entries (handouts) and compendiums, change local volume, view and edit their character sheet.
-* Measure distances on the scene with waypoint movement and shape size.
-* Chat with the other players
-* Make custom rolls and decide who gets to see them
-* Make custom macros with JavaScript
+- Shows a scene (map), customizable with grid, audio, dynamic lighting, fog of war and walls, populated with tokens and image tiles.
+- Allows players to control a token on a scene, access journal entries (handouts, notes, etc.), access compendiums of items and character options, change local volume of sounds and music, and view and edit their character sheet(s).
+- Measure distances on the scene and track movement with waypoints.
+- Chat with the other players.
+- Automate character statistic calculation (system-dependent).
+- Make dice rolls from a character sheet (system-dependent) or from a custom input box and decide who gets to see them
+- Make custom macros with JavaScript
 
-What Foundry doesn’t do (by default, though in some cases they can be done with modules)
-* Automatically resolve rolls (hit or miss, deal damage, etc)
-* ?? 
+What Foundry doesn’t do (by default, though in some cases they can be done with modules):
+- Automatically resolve rolls (hit or miss, deal damage, etc.)
 
 ## Foundry GUI basics
 There is an excellent [player guide](https://foundryvtt.com/article/player-orientation/) on the Foundry website which is the best place for someone brand new to Foundry to start. 
 
 The sidebar tab and layer controls are important and it’s recommended you get acquainted with them. The default player layer controls are basic controls, measurement controls, and journal notes.
 
-Any button on the sidebar tab can be popped out by right-clicking it. So if you want to see the Chat and the Combat Tracker at the same time, right-click one of them.
+Any button on the sidebar tab can be popped out by right-clicking it. If you want to see the Chat and the Combat Tracker at the same time, for example, right-click one or both of them.
 
 ## Measuring distance and area
 ![image7](https://user-images.githubusercontent.com/2079751/169414969-4724c6b1-5cd3-4b4d-b07c-eecff044505b.jpg)
