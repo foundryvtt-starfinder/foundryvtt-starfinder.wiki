@@ -1,7 +1,14 @@
 # What is this guide?
-This guide is aimed towards players who are either new to Foundry, or new to the SFRPG system in Foundry. Depending on how your table is handled, you might not need to know everything in the guide. It’s not a bad idea to be acquainted with what a custom modifier is, but it’s not something you need to know how to do if someone else is setting up your character for you.
+This guide is aimed towards players who are either new to either Foundry or the SFRPG system. Depending on how your table is handled, you might not need to know everything in this guide, but we are aiming for it be as extensive as possible.
 
-If you’re joining a game for a one-shot or just a few sessions, at a minimum I’d recommend reading Foundry Basics, Sheet components under SFRPG character sheet, Using Skills, items and abilities, Your token, Combat Tracker and Initiative. Maybe glance over the Modules section just to see what a module can do and how it might change some of the things in this guide.
+If you’re joining a game for a one-shot or just a few sessions, at a minimum we recommend reading the following sections:
+- [Foundry Basics](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#foundry-basics)
+- [Character Sheet Components](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#sheet-components)
+- [Using Skills, Items and Abilities](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#using-skills-items-and-abilities)
+- [Your Token](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#your-token)
+- [Combat Tracker and Initiative](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#combat-tracker-and-initiative)
+
+It might also be worth glancing over the [Modules](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#modules) section to see what modules can do and how they might change some of the things in this guide.
 
 # Foundry Basics
 ## What is Foundry?
