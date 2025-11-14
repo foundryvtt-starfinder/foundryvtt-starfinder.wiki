@@ -1,11 +1,11 @@
-Welcome to the Starfinder system wiki!
+Welcome to the Starfinder 1st Edition system wiki!
 
-* [Readme](../)
-* [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
-* [New GM's and Players Guide](New-GM's-and-Players-Guide)
-* [Release Notes](../releases)
-* [Issues](../issues)
-* [Contributing](../blob/development/CONTRIBUTING.md)
+* [System Readme](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#modules)
+* [Frequently Asked Questions (FAQ)](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Frequently-Asked-Questions)
+* [New GM and Player Guide](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM-and-Player-Guide)
+* [Release Notes](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/releases)
+* [Issues](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/issues)
+* [Contributing](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/issues)
 
 <!-- 
 TODO
