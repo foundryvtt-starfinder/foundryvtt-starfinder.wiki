@@ -1,11 +1,12 @@
-Welcome to the Starfinder 1st Edition system wiki!
+Welcome to the Starfinder 1st Edition system wiki! Below are a few links to important pages. A full list of available pages can be found in the sidebar on the right-hand side of this page.
 
-* [System Readme](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder?tab=readme-ov-file#starfinder)
-* [Frequently Asked Questions (FAQ)](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Frequently-Asked-Questions)
-* [New GM and Player Guide](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM-and-Player-Guide)
-* [Release Notes](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/releases)
-* [Issues](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/issues)
-* [Contributing](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder?tab=contributing-ov-file#welcome-developers)
+- [Frequently Asked Questions (FAQ)](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Frequently-Asked-Questions) - common questions and answers.
+- [User Guide](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Starfinder-System-User-Guide) - a guide on how to use the Starfinder 1e system.
+
+- [System Readme](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder?tab=readme-ov-file#starfinder) - installation instructions and information on version compatibility.
+- [Release Notes](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/releases) - detailed notes on versions of the game system.
+- [Issues](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/issues) - list of issues (bugs and feature requests) filed by the community.
+- [Contributing](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder?tab=contributing-ov-file#welcome-developers) - how to contribute to this project.
 
 <!-- 
 TODO
