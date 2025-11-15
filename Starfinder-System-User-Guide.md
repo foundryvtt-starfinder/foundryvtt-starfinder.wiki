@@ -1,5 +1,5 @@
 # What is this guide?
-This guide is aimed towards players who are either new to either Foundry or the SFRPG system. Depending on how your table is handled, you might not need to know everything in this guide, but we are aiming for it be as extensive as possible.
+This guide is aimed towards players and Gamemasters who are either new to either Foundry, the SFRPG system, or both. Depending on how your table is handled, you might not need to know everything in this guide, but we are aiming for it be as extensive as possible.
 
 If you’re joining a game for a one-shot or just a few sessions, at a minimum we recommend reading the following sections:
 - [Foundry Basics](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#foundry-basics)
@@ -44,13 +44,17 @@ Any button on the sidebar tab can be popped out by right-clicking it. If you wan
 
 In Foundry, all information within a world is stored in a database populated by "documents". Actors, Items, Tokens, Journals, Scenes, Combats, etc. are all different kinds of document. Documents may also have types to further subdivide them. The Starfinder system uses the default Foundry implementation of most documents with the exception of Actors, Items, Tokens, and Combats. Each of these have special types defined or modified implementations to enable the features of the system.
 
+### Actors
 [Actors](https://foundryvtt.com/article/actors/) represent players, enemies, characters, vehicles, and traps. Actors are defined by their statistics, can be given items that represent physical items or character features, and interact with each other during the course of the game. Actors can be placed onto scenes as Tokens, and make rolls using dice. Starfinder has support for six types of Actor: Player Characters, NPCs (Non-Player Characters), Drones, Hazards, Starships, and Vehicles. Mechs will be added in a future system update.
 
+### Items
 [Items](https://foundryvtt.com/article/items/) are objects that have their own statistics that can be held/assigned to Actors. Items typically cannot be placed onto a scene directly (though the Starfinder system does allow this via the use of a temporary "loot" token). Items are used to represent physical items (weapons, armor, ammunition, magic items, etc.), starship systems and components (shields, thrusters, Drift engines, etc.), character options (species, class, class features, etc.), and more.
 
 A Combat keeps track of actors in initiative, while a token represents an actor when placed onto a scene (map).
 
-# Starfinder Actor Sheets
+
+
+# Actors
 Below is the character sheet of the iconic character Raia, showing a typical Player Character sheet. The sheet is made up of a Header and six tabs: Attributes, Inventory, Features, Spellbook, Modifiers, and Biography. For a full description of the character sheet and how to use it, visit the [Starfinder Actor Sheets](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Starfinder-Actor-Sheets) page.
 
 <img width="800" alt="Character Sheet" src="https://github.com/user-attachments/assets/45aa0826-f1f5-4a47-a6e5-50462b8f6f17" />
