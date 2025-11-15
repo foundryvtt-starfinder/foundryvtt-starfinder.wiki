@@ -50,145 +50,26 @@ In Foundry, all information within a world is stored in a database populated by 
 
 A Combat keeps track of actors in initiative, while a token represents an actor when placed onto a scene (map).
 
-# Starfinder Character Sheet
-Below is the character sheet of the iconic character Raia, used as a reference in the following sections to explain the various parts of the character sheet. The sheet is made up of a Header and six tabs: Attributes, Inventory, Features, Spellbook, Modifiers, and Biography.
+# Starfinder Actor Sheets
+Below is the character sheet of the iconic character Raia, showing a typical Player Character sheet. The sheet is made up of a Header and six tabs: Attributes, Inventory, Features, Spellbook, Modifiers, and Biography. For a full description of the character sheet and how to use it, visit the [Starfinder Actor Sheets](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Starfinder-Actor-Sheets) page.
 
 <img width="800" alt="Character Sheet" src="https://github.com/user-attachments/assets/45aa0826-f1f5-4a47-a6e5-50462b8f6f17" />
 
-### Tooltips and Path References
-In the Header and on the Attributes tab, many values will display a tooltip when hovered over. For calculated values, the tooltip will often specify the items or modifiers being used to calculate the value. In addition, many tooltips will show an _@path_ reference. This can be used in formulas to reference the value being hovered over.
 
 
-## Sheet Header
+# Items
 
-<img width="800" alt="Character Sheet Header" src="https://github.com/user-attachments/assets/b7710995-c2ea-46cf-a871-487bebdcffe4" />
+Items in Starfinder fall into one of four categories:
+- Physical Items
+- Character Options
+- Starship & Vehicle Systems
+- Effects & Conditions
 
-The sheet's header includes important information about the character including their name, portrait, level, amount of experience points, and experience points needed to level up. It also includes text input boxes for a character's species, theme, and alignment. Note that these boxes do not apply any mechanical benefits, they are present only for reference.
+More detail on items can be found on the [Starfinder Items](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Starfinder-Items) page (currently under construction).
 
-Below these text fields, there are 5 boxes. From left to right, these show the character's:
-- Hit Points (HP): Current and Temporary Hit Points can be entered here, while the maximum value calculated from a character's Species and Class(es) is displayed.
-- Stamina Points (SP): Current Stamina Points can be entered, and the maximum value calculated from a character's Class(es) and Constitution modifier is displayed.
-- Energy Armor Class (EAC) and Kinetic Armor Class (KAC): Displays the character's calculated EAC and KAC. These also include buttons that can be pressed to take a 10 Minute or Full Rest, automatically applying the benefits from each.
-- Speed: Displays a character's current main movement speed. Mousing over this will display all of the character's non-zero speeds along with their path references. Clicking on the gear button will open the movement speed editing dialog.
-
-### Movement Speed Dialog
-
-The movement speed dialog box can be used to set a character's base speeds. These can be modified by effects, items, and modifiers, with the final calculated speed shown on the character sheet. Setting a character's Main Movement to a particular type will show that type on the character sheet, and set it as the actor's token's default movement type when first placed onto a scene.
-
-<img width="372" height="378" alt="Movement Speed Dialog" src="https://github.com/user-attachments/assets/9416286c-bf36-4f32-9e52-e3303cef9e87" />
-
-
-## Attributes
-
-Attributes have the basic character information; name, level, race, ability scores and modifiers, skills, speed, EAC, KAC, remaining HP/SP/RP, etc. Most things are calculated automatically based on other information.
-
-Inventory is the character’s inventory. It also lets you use items from the inventory. 
-
-Features shows your class, class features, feats, race, theme, and abilities.
-
-Spellbook has your spells listed by their spell level, and also tracks how many spell slots you have per level.
-
-Modifiers lets you toggle conditions (flat-footed, blinded, dazzled, etc), but also has two sub-pages, called Permanent and Temporary, which you can use to set modifiers for buffs and debuffs.
-
-Biography is a page with a text editor where you can write whatever you want. Note that it’s the permission settings set by the GM that decides whether other players can see your sheet, and by extension what has been written here.
-
-### Attributes page
-HP/SP/AC/Speed
-
-![image23](https://user-images.githubusercontent.com/2079751/169414998-5e614278-b47d-43b4-9e0e-5ec4443acb98.png)
-
-You can manually edit current Hit Points and Stamina. If you want to take a short or long rest, press the corresponding buttons under EAC/KAC. Short rest automatically consumes a resolve point and gives you max SP. Long rest automatically recharges your spell slots, resolve points, stamina and 1HP per character level.
-
-### Ability score
-To change ability score, change the value in the bottom right corner of the ability score.
-
-![image26](https://user-images.githubusercontent.com/2079751/169414891-0e02ee9a-ccef-4562-9166-2d2e6108bc29.png)
-
-The number in the bottom left shows the ability score modifier. You can add ability damage, penalty and drain in the boxes above the ability score name.
-
-### Skills
-To change ranks in a skill, edit skill’s Ranks column. It automatically caps your ranks to your character level, and tells you how many skill ranks you have. If the Skill Ranks shows the incorrect amount (e.g. if you’re a human with additional skills), check the [custom modifiers](https://docs.google.com/document/d/1b46l_RUvwu1XsSloSG0LFnMHnQ_o7qC4qWYZSLs77NY/edit#heading=h.gajayzsnytpu) section.
-
-![image22](https://user-images.githubusercontent.com/2079751/169414996-01317471-7a09-4a03-993f-c2d231c724a3.png)
-
-Check mark before the skill’s name indicates whether it’s a class skill.<br/>
-Asterisk after the skill’s name indicates whether it’s affected by armor check penalties.<br/>
-Cross after the skill’s name indicates whether it’s a trained skill.
-
-To edit a skill’s properties, right-click the skill. Besides changing class skill / armor check penalty / trained properties, you can also change which ability score the skill uses.
-
-Saves, Initiative, CMD, BAB, Resolve
-
-![image48](https://user-images.githubusercontent.com/2079751/169414923-fa7b8a4a-e938-4a6a-98c3-f3b7f746ce82.png)
-
-You can manually add modifiers by entering them in the misc window, as well as modify your current resolve points.
-
-### Misc information
-![image36](https://user-images.githubusercontent.com/2079751/169414910-a938ad7c-aabb-4678-8ee8-9f4d4b2b07a4.png)
-
-You can manually enter information for all rows, either by clicking the number or the edit button on the far right side. None of the information is used to automatically calculate anything.
-
-~~Opening Special Traits by clicking the cog allows you to enable tracking Solarian Attunement in combat.~~ This has been removed from the system, and replaced with the much more robust [Actor Resources.](https://docs.google.com/document/d/1b46l_RUvwu1XsSloSG0LFnMHnQ_o7qC4qWYZSLs77NY/edit#heading=h.g9fa8hbo314w)
-
-### Inventory
-![image12](https://user-images.githubusercontent.com/2079751/169414976-559edef2-ad6f-415c-96bd-006365c2e939.png)
-
-The inventory window automatically calculates wealth based on all items’ combined value, but does not take credits or UPBs into account. You can change your available credits and UPBs in the top right.
-
-You can equip an item by clicking the checkbox on the far right (Laser pistol, azimuth is not equipped, but the Knife, survival is). You edit an item by clicking the edit button next to the checkbox, and delete an item by clicking the trash can. Clicking an item’s name expands the item’s description and shows basic information about the item; type, properties, range, etc.
-
-If a weapon is equipped, you can make attack and damage rolls from the inventory sheet. If an armor is equipped, its AC values and armor penalties are automatically added to your character.
-
-You can split a stack by right-clicking it. 
-
-Move items into containers by dragging them to the container. Weapons are considered containers for weapon fusions and armors are considered containers for armor upgrades.
-
-The blue bar at the bottom of the page shows how much you’re currently carrying, and what your total limit is. The halfway point marked on the bar is when you’re encumbered.
-
-### Features page
-![image62](https://user-images.githubusercontent.com/2079751/169414953-16388504-b156-4299-b145-7b0287c4dbee.png)
-
-You can see, and edit, individual classes’ levels and what type of actions abilities are. Clicking an item’s name shows descriptions and details about the item.
-
-### Spellbook page
-![image33](https://user-images.githubusercontent.com/2079751/169414905-31633357-4310-48cc-a1dc-e3d020e16c87.png)
-
-You can see spells’ levels and edit how many spell slots you have for a specific level, both current and total. Clicking a spell’s name shows its descriptions and some basic details about the spell. In this case, Acidic Mist shows its area size and type, what kind of action it is, range, and duration.
-
-### Modifiers Page
-![image21](https://user-images.githubusercontent.com/2079751/169414993-cf979fc7-f6ba-4491-8d64-ea553241ca14.png)
-
-The modifiers page lets you toggle the common conditions, and it applies the appropriate modifiers. You can also add custom modifiers under the temporary and permanent pages.
-
-### Biography Page
-![image14](https://user-images.githubusercontent.com/2079751/169414984-170e5a51-f813-4b0b-9ae2-73f885fc2693.png)
-
-Click the button in the upper right corner to enter edit mode.
-
-## Adding an object from a compendium
-By default SFRPG comes with the following compendiums.
-* **Alien Archives**: Various NPCs and monsters. Fairly up to date, but data entry is still needed. Largely irrelevant to a player.
-* **Class Features**: Most class features exist, but need data entry. Things added from here will need to have custom modifiers added.
-* **Classes**: CRB, COM and TR classes are in here.
-* **Conditions**: CRB conditions added.
-* **Equipment**: There are some things missing (some personal, magical and technological items come to mind), but nearly all weapons and armor are in here. 
-* **Feats**: Most feats are added.
-* **Races**: Most races are added.
-* **Spells**: Very nearly all spells are added.
-* **Starship Actions**: All added.
-* **Starship Components**: Most starship components are added.
-* **Themes**: All themes but the most recent are added.
-* **Universal Creature Rules**: Unsure. Irrelevant to a player.
-* **SFRPG Rules**: Used to make lists which are easier to read, sorting weapons and armor by type, spells by class, etc. Not up to date. Missing most things added after CRB.
-* **Tables / Rolltables**: Has a rollable table that lets you roll for the confusion condition.
-
-![image59](https://user-images.githubusercontent.com/2079751/169414944-35cdf249-67aa-41be-83d0-80f09d640177.png)
-
-Click Compendium Packs in the sidebar and pick a compendium. Drag and drop an item to your character sheet. It’s now on your character.
-
-You can search for an item in the compendium window that opens. At the bottom of the compendium sidebar, there is also an alternative to open the equipment, spells and starship components compendiums in a window that lets you filter on certain properties, like weapon type and subtype.
 
 ## Modifying an object
+
 ![image8](https://user-images.githubusercontent.com/2079751/169414970-541fdb54-9239-4da0-a88f-71f444137b53.png)
 
 If you want to modify an object on your character sheet, you click the edit button on the right side. It opens a new window where you can edit the object’s description, details and modifiers. If you want to change a class’s level, you do that under details.
@@ -197,7 +78,36 @@ If you want to modify an object on your character sheet, you click the edit butt
 
 Most things can be changed here about objects, and each object’s details mage will be different based on its type; a weapon will let you change attack and damage modifiers, an armor will let you change its ACs and dex cap, a spell will let you change damage and DCs. There are more things that can be edited on each of those types, but it gives you a general idea.
 
-# Using skills, items and abilities
+
+
+# System Compendiums
+
+By default SFRPG comes with the following compendiums.
+- **Alien Archives**: Various NPCs and monsters. Fairly up to date, but data entry is still needed. Largely irrelevant to a player.
+- **Class Features**: Most class features exist, but need data entry. Things added from here will need to have custom modifiers added.
+- **Classes**: CRB, COM and TR classes are in here.
+- **Conditions**: CRB conditions added.
+- **Equipment**: There are some things missing (some personal, magical and technological items come to mind), but nearly all weapons and armor are in here. 
+- **Feats**: Most feats are added.
+- **Races**: Most races are added.
+- **Spells**: Very nearly all spells are added.
+- **Starship Actions**: All added.
+- **Starship Components**: Most starship components are added.
+- **Themes**: All themes but the most recent are added.
+- **Universal Creature Rules**: Unsure. Irrelevant to a player.
+- **SFRPG Rules**: Used to make lists which are easier to read, sorting weapons and armor by type, spells by class, etc. Not up to date. Missing most things added after CRB.
+- **Tables / Rolltables**: Has a rollable table that lets you roll for the confusion condition.
+
+![image59](https://user-images.githubusercontent.com/2079751/169414944-35cdf249-67aa-41be-83d0-80f09d640177.png)
+
+Click Compendium Packs in the sidebar and pick a compendium. Drag and drop an item to your character sheet. It’s now on your character.
+
+You can search for an item in the compendium window that opens. At the bottom of the compendium sidebar, there is also an alternative to open the equipment, spells and starship components compendiums in a window that lets you filter on certain properties, like weapon type and subtype.
+
+
+
+# Using Skills, Items and Abilities
+
 Clicking something that is “rollable” opens up a roll dialogue window. You can add any situational bonus (or penalties) in the Situational Bonus window. You can choose Roll Mode to either be public, privately to only GM, privately for yourself. 
 
 ![image39](https://user-images.githubusercontent.com/2079751/169414912-cb25a116-cf6f-4d2b-96f8-43447073974e.png)
@@ -208,10 +118,13 @@ Clicking an object’s icon posts the item to chat, along with some nifty things
 
 Clicking any of the buttons makes the relevant roll. Note that if you have several tokens that you control in the current scene, make sure you have the one you want to be rolling to be targeted - this won’t be relevant to most players, since they’ll only have access to their own token. The person getting targeted by the effect clicks the save button, and it will roll that actor’s save instead of the one making the attack.
 
+
 ## Skills
 To make a skill roll, click the skill you want to use on the character sheet.
 
-## Weapons / Attacks
+
+## Rolling Attacks
+
 Either click the weapon or attack’s icon to post it to chat and click from there, or click the Attack or Damage buttons on it from the inventory. If the weapon doesn’t have the Attack or Damage buttons in the inventory, it’s probably not equipped.
 
 An attack roll has several options in the roll window by default. 
@@ -224,10 +137,8 @@ Check the box with the modifier you want to use. If you’re making a full attac
 
 The damage roll lets you choose between a normal and critical. Critical roll will roll the damage twice.
 
-## Consumables
-Consumables are used the same way as attacks, but can be set to automatically consume the item when clicked.
 
-## Rolled damage
+## Rolling Damage
 To resolve rolled damage dealt to a character you’re controlling, you have a few options.
 * Change it in your character sheet.
 * Apply it to your token. You can use either flat values, which changes it to that number (writing just 5 makes the value 5), or add/remove by writing +X (writing +5 in the window with 20, makes it 25).
@@ -238,7 +149,13 @@ To resolve rolled damage dealt to a character you’re controlling, you have a f
 
 ![image3](https://user-images.githubusercontent.com/2079751/169414963-4d55d922-45a5-4114-82d4-caefade03239.png)
 
-# Custom Modifiers with examples
+
+## Consumables
+Consumables are used the same way as attacks, but can be set to automatically consume the item when clicked.
+
+
+
+# Custom Modifiers
 This is where it can get a bit fiddly, but also where the SFRPG system shows one of its best features. For items or features you can add a custom modifier that is active either constantly, or as a roll formula that can be used contextually.
 
 Using an android operative with the ghost specialization as an example, they wouldn’t get Constructed racial trait bonus to all saving throws, but would get it to some. They also wouldn’t get Trick Attack damage added to all damage rolls, but would get it to some. They would also want their operative weapons to use dex for attack but strength for damage. They would also get a free skill rank to Acrobatics and Stealth from Ghost, and their Trick Attack roll gets a bonus to its check. Let’s make those changes.
@@ -313,8 +230,11 @@ Finally, let’s add the two free skill ranks Ghost gives. Make a new feature (o
 
 ![image53](https://user-images.githubusercontent.com/2079751/169414929-6e258a3d-4d27-4b23-84d6-bea0df659756.png)
 
-# Common modifiers
+
+
+# Common Modifiers
 Expanding on the custom modifiers in the section above, here are some common modifiers (Work In Progress).
+
 
 ## Weapon Specialization
 Since there are four values of Weapon Specialization (0.5 per level, 1 per level, 1.5 per level and 2 per level), adding them has to be done with care, particularly as they can overlap. Adding the 1 per level weapon specialization is easy enough. The modifier is @details.level.value, the Effected Attribute is Specific Weapon Damage, and Specific Affected Value is the weapon type you want to add.
@@ -345,6 +265,8 @@ What this does to the damage is that it adds +1 per level from Basic Melee Weapo
 
 There is a pitfall with setting up Weapon Specialization this way, that there’s no real, non-hacky, way around at the moment. If you have a character that uses an Advanced Weapon without having the Weapon Specialization for it, if it’s also Operative it will add the 0.5 Weapon Specialization from the Operative Weapon modifier. If that’s the use case, consider adding the Operative modifier as a Roll Modifier.
 
+
+
 # Actor Resources
 Actor Resources are a way to track actor-specific things. Those resources can then be used to set up scaling modifiers (such as negative levels) or toggling modifiers on and off. Very handy.
 
@@ -353,6 +275,7 @@ Under the Features page, click +Add on the Actor Resources line.
 ![image63](https://user-images.githubusercontent.com/2079751/169414955-8efafcc0-d749-4c02-a47f-81be179bf8a9.png)
 
 Type and subtype are just its name, but also allows you to set it up as a way to track modifiers elsewhere. @type.subtype.base or @type.subtype.value lets you use the actor resource as a modifier - just like you would use @details.level.value to get a character’s level - and is also what you’d use to show it in Token Tooltip Alt. Base is its current value. Value range is its minimum and maximum value. Look in the macro section for a quick and easy way to change resource values.
+
 
 ## Solar Attunement
 ![image56](https://user-images.githubusercontent.com/2079751/169414937-732c7c00-7fb3-4a53-941a-fa7cbe0fc9ed.png)
@@ -384,6 +307,7 @@ If you want to, you can have the same resource handle both of the Attunement mod
 
 It works exactly the same way, but by adding 0 - in front of sign(), it’ll now check for if the resource value is -1 or less.
 
+
 ## Stacking bonuses or penalties
 Another way to use actor resources is as a basis for scaling modifiers. Let’s use negative levels as an example. Each negative level adds some penalties, and they stack with the number of negative levels on the character. This example will focus on the AC penalty, but it works the same for the other ones as well.
 
@@ -392,6 +316,8 @@ New Actor Resource called Negative Levels, i called it type: negative and subtyp
 ![image41](https://user-images.githubusercontent.com/2079751/169414914-f66db3a6-58c1-48b5-bce9-e5574eb57383.png)
 
 Set up each of the modifiers you need for the Effected Attribute.
+
+
 
 # Your token
 Right-clicking your token brings up a few buttons. By default, on the left side from top to bottom is Elevation, Configuration and Targeting. On the right side it’s Assign Status Effects and Toggle Combat State.
@@ -429,6 +355,8 @@ Assign Status Effects allows you to toggle conditions the same way you can from 
 
 Toggle Combat State adds the token to the Combat Tracker, or removes it if it’s already there.
 
+
+
 # Combat Tracker and Initiative
 When the GM has added an encounter, as a player you can add yourself to the combat tracker, assuming you have a token on the scene where the combat is activated. Click the die next to your character to roll for initiative.
 
@@ -437,6 +365,8 @@ When the GM has added an encounter, as a player you can add yourself to the comb
 During your turn, the combat tracker gets an extra button at the bottom, End Turn, which you can click to end your turn.
 
 ![image46](https://user-images.githubusercontent.com/2079751/169414920-7bd88803-9608-4422-ad82-2285269be4cb.png)
+
+
 
 # Macros
 Macros are made with JavaScript and there are a lot of good resources out there that can help you with that. I’ll give a quick example, though.
@@ -543,128 +473,12 @@ if (!resource)
 })();
 ```
 
+
+
 # Modules
-Foundry VTT is easily modifiable through modules, which are community-made addons/plugins. Some of them are specific to certain game systems, some of them are system agnostic.
+Foundry VTT is easily modifiable through modules, which are community-made addons/plugins. Some of them are specific to a game system or systems, while others are system agnostic. While no modules are required, there are some that are very handy and that we recommend. For a list of these, see the [FAQ page](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Frequently-Asked-Questions#what-are-some-recommended-modules-for-starfinder).
 
-I’ll list a few examples of modules that might make a difference for you as a player. Some of the modules come with settings for you as a player, which you can access from the Sidebar, Game Settings, Configure Settings, Module Settings.
 
-![image15](https://user-images.githubusercontent.com/2079751/169414986-48d3dd6b-4bb6-4c01-8dfd-715850d46584.png)
-
-## Dice So Nice!
-Adds rolling 3d Dice. As a player, change color, sounds and feel of the dice.
-
-## Token Tooltip Alt
-Adds the ability for a custom tooltip for tokens. Personally I set them to show HP/SP/RP, ACs and movement speed, but can be customized to show almost anything you want from your character sheet. The GM sets up what is shown, but as a player you can change the way it looks. The tooltip size is a bit on the large side by default. I recommend lowering the Font Size, increasing the Max Rows, and, of course, enabling Dark Mode.
-
-## Deepflame’s Chat Cards
-Adds color to a chat message’s frame, showing who made the chat message. A player can make some visual changes for it. 
-
-## Drag Ruler
-Changes behavior of dragging a token, automatically adding a ruler to it. Drag, click space to place a waypoint, release to move along the path.
-
-## Not Your Turn!
-If a player moves when it’s not their turn, this mod can either prevent movement altogether, or post a warning letting you know it’s not your turn. GM changes settings for this, but good to know in case you can’t move or get a warning about movement.
-
-## Token Action Hud
-Adds buttons for actions that you’d otherwise need to access your character sheet to do. Want to make a reflex saving throw? Hover over Saves and click Reflex. Want to attack with a weapon? Hover over Equipment, choose your weapon and it’ll get posted to the chat as if you’d clicked the icon, and can roll attack/damage from there. Want to roll a specific skill? Hover over Skills and click the one you want. Default location is at the top of the screen, but it can be moved to where you want it.
-
-![image38](https://user-images.githubusercontent.com/2079751/169414911-60dad6aa-cbd3-455c-a32d-ba221c7aeca3.png)
-
-## Alternative Rotation
-Normally you rotate a token by pressing SHIFT and clicking the arrow keys or scrolling the mouse wheel. Alternative Rotation allows for a smoother rotation by holding shift and dragging from a token towards the direction you want to face. Depending on how the GM has set up vision, it might be necessary to turn to see things, and this module makes that smoother.
-
-## Turn Marker
-Adds a symbol underneath the token whose turn it is during combat. As a player you can change toggle its animation and set the animation speed.
 
 # Being a Starfinder GM in Foundry
-GM basics - prepping the game
-
-The minimum to run a Starfinder game in Foundry is a scene to play on and actors to use. There are extra layers of fluff that can be added on top of that for visuals, sound and QoL improvements, but let’s start with the basics. There are many different ways to do this, but this is just an example.
-
-## Scenes
-A general Foundry guide to scenes can be found here: https://foundryvtt.com/article/scenes/
-
-## Importing a map
-Paizo maps are generally not very easy to import. The grid is uneven and they need to be stretched a different amount in each direction. A handy tool for doing that is the brilliant tool Map Align (which can be found here: https://www.fantasygrounds.com/forums/showthread.php?19813-Map-Align-Utility-to-scale-and-align-map-to-grid ). You’ll want the LAA aware version, so make sure you grab the right zip. There is also a good video guide in that post.
-
-Step 1: Get the map from the PDF. I use Adobe Acrobat Reader for it, click the image, ctrl+c, open it up in Gimp, ctrl+shift+v (import), ctrl+shift+e (export), save it as jpg. The image is, unfortunately, unusable as a map because of how stretched it is. Note: There are other ways to get an image file from a PDF, and some that will get all the images in the file, but I personally find this method to be fine.
-
-Step 2: Open the map image file in Map Align. Zoom in on the map in the top left corner, where you have a clear grid square. 
-
-![image34](https://user-images.githubusercontent.com/2079751/169414907-f531e243-cfac-4a11-8378-6cb89687662a.png)
-
-Click the _Draw new grid_ with the mouse button.
-
-![image16](https://user-images.githubusercontent.com/2079751/169414989-4135cccf-8f48-4c61-9d93-3b1777d6b67a.png)
-
-Draw the box as close as you can to the grid. The closer you get it, the easier it is to align in the next step.
-
-![image6](https://user-images.githubusercontent.com/2079751/169414967-e6531d3e-feb3-4560-b657-85efcb470ca5.png)
-
-Once that’s done, the red grid overlay should line up quite well with the map grid, but not quite right. Check the bottom right corner of the map. 
-
-![image17](https://user-images.githubusercontent.com/2079751/169414990-e2eb32d3-f5af-4049-bd80-c818feed04ae.png)
-
-As you can see, height is good, but width isn’t right. Increase and decrease the tile width by 1/8 until you get it as close as you can for a square close to the bottom right corner. If it’s still not quite right, click the 1/6 once and then try again with 1/8. 
-
-![image29](https://user-images.githubusercontent.com/2079751/169414897-9c4d81bd-73c0-43d4-b5dd-0833cdad5b1c.png)
-
-Because we started with the top left corner, and then aligned it with the bottom right corner, we shouldn’t have to do more adjustments. For some maps, there’s no grid square you can see in the corner - most commonly for starship maps - and you’ll have to use something closer to the middle. It gets more difficult and you’ll have to check the different areas of the map as you change the tile width or tile height. 
-
-![image30](https://user-images.githubusercontent.com/2079751/169414898-3d96de1f-167c-4568-9fc7-7f8252bf4de8.png)
-
-Save the map, and you now have a grid that is easily aligned in Foundry. 
-
-Step 3: Upscaling. Map Align doesn’t do so well on image quality. A solution is to upscale the image. It’s entirely optional, but if it’s a map with lots of details I personally think it’s worth it. For this example, I used https://bigjpg.com/ (and lots of yelling ENHANCE! at my monitor). I haven’t done comparisons on the different available upscaling sources, but I think this one suits my purposes. It has a few different settings, is free, and lets you do more than one image. It’s difficult to show a fair comparison in this document, since the format used to show the comparison will make a difference. The differences are clearer than the example shown, but for the purposes of giving you an indication of what it might look like, it works.
-
-![image32](https://user-images.githubusercontent.com/2079751/169414901-5a2b7419-d70d-42af-8105-90da96c76b61.png)
-
-Original (size: 3.13MB): You can see Paizo’s terrible grid in action.
-
-After Map Align (size: 515KB): Grid is good, but lots of detail is lost. It’s quite grainy. 
-
-Upscaled art highest noise reduction (size: 2.2MB): Least grain. Changes the style slightly.
-
-Upscaled photo medium noise reduction (size: 2.03 MB): Not as good as maximum noise reduction, but same size. 
-
-Upscaled photo maximum noise reduction (size: 2.11 MB): Doesn’t change the style, looks closest to the original. 
-
-Upscaled converted to webp (size: 900KB: The upscaled photo maximum noise, exported from Gimp as webp. The quality is as good as, or better, than the original, while still being fairly small. This is the end product I use.
-
-Step 4: Load it into Foundry, as per Foundry’s own guide. The image file from Map Align will tell you the grid size. Default is 70, so if you set it to that when making the scene, it should be aligned right away. Occasionally, the upscaling will change the grid size. This example map I used gave me four Foundry grids per map grid. So I set the grid size in configuration to double the default size (140), and the grid was perfectly aligned. 
-
-![image45](https://user-images.githubusercontent.com/2079751/169414919-d3941440-43a5-4c31-a6be-649f623be6fa.png)
-
-You can use the module Grid Scale Menu to make aligning grids easier if they’re the right size, but not exactly aligned. 
-
-![image20](https://user-images.githubusercontent.com/2079751/169414992-cb9c3557-ce9c-47ca-af04-cf0825a922f2.png)
-
-When the module is active, click the wrench and then the ruler. Click as close to a corner of the map grid as you can, and then choose the other ruler and do the same thing. 
-
-Step 5: Add walls and lighting. Lots of good guides on how to do that. I suggest Encounter Library. Walls: https://www.youtube.com/watch?v=rXytTcZrGNo. Lighting: https://www.youtube.com/watch?v=nvv0GJINMoE
-
-The scene is done. All in all, it takes me about 5-10 minutes for the steps before adding walls and lighting, about half of which is waiting for upscaling. 
-
-## Setting up NPCs
-Three words: Starfinder Statblock Parser. It is, by far, the best module for the Starfinder system on Foundry. Most of the non-named NPCs in Starfinder are added to the Alien Archives compendium, but it’s not a catch-all by any means. 
-
-Once the Starfinder Statblock Parser is running, under the Actors Directory you have a new button at the bottom. 
-
-![image4](https://user-images.githubusercontent.com/2079751/169414965-1ec33d1d-48f8-49c6-af16-d754a475b23f.png)
-
-Copy a statblock (from a PDF, aonsrd.com, or one made by the monster builder on sfrpgtools.com). Click the Parse Statblock button, and paste it into the dialog that pops out. Click Ok, and it’ll make the NPC for you. Yes, it really is as easy as that. 
-
-Note: Some things will disrupt the parsing. If an item is specified as coming from a book with superscript, such as the AR in Warfanᴬᴿ, it won’t find the proper item. It’s not a big deal, but it’s easier to just remove the superscript from the statblock before you paste it, than it is to enrich the item object with information afterwards.
-
-When you parse a statblock, the NPC will have a loot bag under its Inventory. 
-
-![image25](https://user-images.githubusercontent.com/2079751/169414889-93b75539-a5df-422e-b032-8f289929af05.png)
-
-If you want to let your players loot the enemy, all you have to do is drag that bag to the map scene/canvas. The players can then double-click it on the map and get a “loot sheet”, from which they can take the items by dragging it to their inventory.
-
-It’s important to note that the NPC attack bonus and damage comes from the weapons. Looking at the Underwater Tactical Spear. 
-
-![image64](https://user-images.githubusercontent.com/2079751/169414957-6857570f-a987-44a3-9469-85324d5d1fdf.png)
-
-If you give a player the weapon that isn’t in the loot bag, or if you give a player a weapon from an NPC in Alien Archives that doesn’t have a loot bag, they will also get the bonus to attack rolls and the NPC’s damage bonus. You don’t want that.
-(Work in progress - more to come)
+The Starfinder system aims to make it as easy as possible to be a GM using the system. For instructions on how to GM a game using the system, please see the [GM Guide](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/GM-Guide).
