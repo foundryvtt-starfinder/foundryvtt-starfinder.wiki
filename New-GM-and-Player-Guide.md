@@ -10,7 +10,10 @@ If you’re joining a game for a one-shot or just a few sessions, at a minimum w
 
 It might also be worth glancing over the [Modules](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/New-GM's-and-Players-Guide#modules) section to see what modules can do and how they might change some of the things in this guide.
 
+
+
 # Foundry Basics
+
 
 ## What is Foundry?
 
@@ -28,6 +31,7 @@ What Foundry does for a player (may vary depending on the GM’s settings):
 What Foundry doesn’t do (by default, though in some cases they can be done with modules):
 - Automatically resolve rolls (hit or miss, deal damage, etc.)
 
+
 ## Foundry GUI basics
 There is an excellent [player guide](https://foundryvtt.com/article/player-orientation/) on the Foundry website which is the best place for someone brand new to Foundry to start. 
 
@@ -35,25 +39,46 @@ The sidebar tab and layer controls are important and it’s recommended you get 
 
 Any button on the sidebar tab can be popped out by right-clicking it. If you want to see the Chat and the Combat Tracker at the same time, for example, right-click one or both of them.
 
-## Measuring distance and area
-![image7](https://user-images.githubusercontent.com/2079751/169414969-4724c6b1-5cd3-4b4d-b07c-eecff044505b.jpg)
 
-To measure the distance between two points, either use the Measure Distance tool, or CTRL and drag. To create a waypoint for drag distance, hold CTRL and left-click where you want the waypoint (e.g. where you’re making a turn). To undo the last waypoint, right-click. The first number on the end point shows the distance from the last waypoint, the second number shows the total distance of the path. 
+## Foundry "Documents"
 
-If you start by CTRL and drag from your token, you can click space to make your character move across the selected path.
-To measure an area, choose the shape you want from Measurement Controls, then click and drag from the source point. 
+In Foundry, all information within a world is stored in a database populated by "documents". Actors, Items, Tokens, Journals, Scenes, Combats, etc. are all different kinds of document. Documents may also have types to further subdivide them. The Starfinder system uses the default Foundry implementation of most documents with the exception of Actors, Items, Tokens, and Combats. Each of these have special types defined or modified implementations to enable the features of the system.
 
-![image35](https://user-images.githubusercontent.com/2079751/169414909-4ef98b5b-0f0a-48e4-8983-d4c6b2e88ea9.jpg)
+[Actors](https://foundryvtt.com/article/actors/) represent players, enemies, characters, vehicles, and traps. Actors are defined by their statistics, can be given items that represent physical items or character features, and interact with each other during the course of the game. Actors can be placed onto scenes as Tokens, and make rolls using dice. Starfinder has support for six types of Actor: Player Characters, NPCs (Non-Player Characters), Drones, Hazards, Starships, and Vehicles. Mechs will be added in a future system update.
 
-To delete a measuring point, hover over the point with the mouse cursor and press delete or backspace.
+[Items](https://foundryvtt.com/article/items/) are objects that have their own statistics that can be held/assigned to Actors. Items typically cannot be placed onto a scene directly (though the Starfinder system does allow this via the use of a temporary "loot" token). Items are used to represent physical items (weapons, armor, ammunition, magic items, etc.), starship systems and components (shields, thrusters, Drift engines, etc.), character options (species, class, class features, etc.), and more.
 
-How the measuring tools work can change depending on which game system is being used.
+A Combat keeps track of actors in initiative, while a token represents an actor when placed onto a scene (map).
 
-# SFRPG character sheet in Foundry
-![image58](https://user-images.githubusercontent.com/2079751/169414941-960392ad-f059-4776-b5ac-2de906b39ef5.jpg)
+# Starfinder Character Sheet
+Below is the character sheet of the iconic character Raia, used as a reference in the following sections to explain the various parts of the character sheet. The sheet is made up of a Header and six tabs: Attributes, Inventory, Features, Spellbook, Modifiers, and Biography.
 
-## Sheet components
-The sheet consists of six pages. Attributes, Inventory, Features, Spellbook, Modifiers, Biography.
+<img width="800" alt="Character Sheet" src="https://github.com/user-attachments/assets/45aa0826-f1f5-4a47-a6e5-50462b8f6f17" />
+
+### Tooltips and Path References
+In the Header and on the Attributes tab, many values will display a tooltip when hovered over. For calculated values, the tooltip will often specify the items or modifiers being used to calculate the value. In addition, many tooltips will show an _@path_ reference. This can be used in formulas to reference the value being hovered over.
+
+
+## Sheet Header
+
+<img width="800" alt="Character Sheet Header" src="https://github.com/user-attachments/assets/b7710995-c2ea-46cf-a871-487bebdcffe4" />
+
+The sheet's header includes important information about the character including their name, portrait, level, amount of experience points, and experience points needed to level up. It also includes text input boxes for a character's species, theme, and alignment. Note that these boxes do not apply any mechanical benefits, they are present only for reference.
+
+Below these text fields, there are 5 boxes. From left to right, these show the character's:
+- Hit Points (HP): Current and Temporary Hit Points can be entered here, while the maximum value calculated from a character's Species and Class(es) is displayed.
+- Stamina Points (SP): Current Stamina Points can be entered, and the maximum value calculated from a character's Class(es) and Constitution modifier is displayed.
+- Energy Armor Class (EAC) and Kinetic Armor Class (KAC): Displays the character's calculated EAC and KAC. These also include buttons that can be pressed to take a 10 Minute or Full Rest, automatically applying the benefits from each.
+- Speed: Displays a character's current main movement speed. Mousing over this will display all of the character's non-zero speeds along with their path references. Clicking on the gear button will open the movement speed editing dialog.
+
+### Movement Speed Dialog
+
+The movement speed dialog box can be used to set a character's base speeds. These can be modified by effects, items, and modifiers, with the final calculated speed shown on the character sheet. Setting a character's Main Movement to a particular type will show that type on the character sheet, and set it as the actor's token's default movement type when first placed onto a scene.
+
+<img width="372" height="378" alt="Movement Speed Dialog" src="https://github.com/user-attachments/assets/9416286c-bf36-4f32-9e52-e3303cef9e87" />
+
+
+## Attributes
 
 Attributes have the basic character information; name, level, race, ability scores and modifiers, skills, speed, EAC, KAC, remaining HP/SP/RP, etc. Most things are calculated automatically based on other information.
 
