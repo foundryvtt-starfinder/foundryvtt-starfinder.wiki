@@ -50,7 +50,7 @@ In Foundry, all information within a world is stored in a database populated by 
 ### Items
 [Items](https://foundryvtt.com/article/items/) are objects that have their own statistics that can be held/assigned to Actors. Items typically cannot be placed onto a scene directly (though the Starfinder system does allow this via the use of a temporary "loot" token). Items are used to represent physical items (weapons, armor, ammunition, magic items, etc.), starship systems and components (shields, thrusters, Drift engines, etc.), character options (species, class, class features, etc.), and more.
 
-A Combat keeps track of actors in initiative, while a token represents an actor when placed onto a scene (map).
+A **Combat** keeps track of actors in initiative, while a **Token** represents an actor when placed onto a **Scene** (map).
 
 
 
