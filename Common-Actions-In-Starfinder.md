@@ -1,0 +1,1 @@
+This page includes instructions on how to perform common actions in the Starfinder game system.
