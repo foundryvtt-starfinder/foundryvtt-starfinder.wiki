@@ -18,8 +18,8 @@ If you have not targeted a token when making this roll, the roll formula and its
 
 If you did target a token before making the roll, the system will attempt to evaluate the result and determine if it was a hit or miss. The system checks the item's Action Target to determine whether the attack was made against EAC, KAC, KAC + 8, a flat AC value of 5 or 15, etc. If the roll value is higher than this, the "Target" roll tag at the bottom of the chat card will display what the roll was against and whether it was a hit (green) or miss (red). Additionally, for the GM only, the value of the roll target will be displayed.
 
-<img width="515" height="510" alt="image" src="https://github.com/user-attachments/assets/2d3e1703-3d9a-4b94-a1f3-a787ea2f2058" /> 
-<img width="512" height="510" alt="image" src="https://github.com/user-attachments/assets/4baf55e9-e6b9-48f2-8eea-305513e7e788" />
+<img width="255" height="255" alt="image" src="https://github.com/user-attachments/assets/2d3e1703-3d9a-4b94-a1f3-a787ea2f2058" /> 
+<img width="255" height="255" alt="image" src="https://github.com/user-attachments/assets/4baf55e9-e6b9-48f2-8eea-305513e7e788" />
 
 Attack roll chat cards as displayed for the GM (left) and players (right). See the _Targeting an Enemy/Ally_ section for how to target tokens.
 
