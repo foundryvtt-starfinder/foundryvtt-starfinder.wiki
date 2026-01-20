@@ -62,56 +62,64 @@ Below is the character sheet of the iconic character Raia, showing a typical Pla
 
 
 # Items
-
 Items in Starfinder fall into one of four categories:
 - Physical Items
 - Character Options
 - Starship & Vehicle Systems
 - Effects & Conditions
 
-More detail on items can be found on the [Starfinder Items](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Starfinder-Items) page (currently under construction).
+Below is an example of an item sheet in Starfinder, in this case a Class Feature character option for the Operative class called Trick Attack. It has three tabs: Description, Details, and Modifiers. Not all item types will have all three tabs, but most will. For a full description of items, see the [Starfinder Items](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Starfinder-Items) page (currently under construction).
+
+<img width="771" height="600" alt="image" src="https://github.com/user-attachments/assets/7f258d8f-bd4f-4a33-b249-f021c1ff13ff" />
+
+Items can exist on the _Items_ tab on the right side of the screen, as actors exist on the _Actors_ tab, but items can also exist on actors as sub-documents (where they will appear on the actor's sheet in an appropriate location). In this case, the item is referred to as being "owned" by the actor. It is important to note that when an item is placed on an actor's sheet, it is fully cloned from the original and becomes an independent item. If an item owned by an actor is edited, changes are not propagated back to the original item, and vice versa.
 
 
-## Modifying an object
+## Modifying an owned item
+If you are looking at an item on a character sheet and want to modify it you must open its Item Sheet by clicking the edit button on the right side. Within the Item Sheet you can then edit the object’s description, details and modifiers.
 
-![image8](https://user-images.githubusercontent.com/2079751/169414970-541fdb54-9239-4da0-a88f-71f444137b53.png)
-
-If you want to modify an object on your character sheet, you click the edit button on the right side. It opens a new window where you can edit the object’s description, details and modifiers. If you want to change a class’s level, you do that under details.
-
-![image5](https://user-images.githubusercontent.com/2079751/169414966-1deafd13-cf5b-4fd5-9060-f5912ab30e3f.png)
-
-Most things can be changed here about objects, and each object’s details mage will be different based on its type; a weapon will let you change attack and damage modifiers, an armor will let you change its ACs and dex cap, a spell will let you change damage and DCs. There are more things that can be edited on each of those types, but it gives you a general idea.
+<img width="701" height="59" alt="image" src="https://github.com/user-attachments/assets/5ec97319-03b0-426d-aa80-2ab526cc0459" />
 
 
 
 # System Compendiums
+The SFRPG system includes the following compendiums. Note that all compendiums are a work in progress (WIP). Any errors or omissions should be reported on the Github page, and we are always looking for contributors willing to assist with data entry.
 
-By default SFRPG comes with the following compendiums.
-- **Alien Archives**: Various NPCs and monsters. Fairly up to date, but data entry is still needed. Largely irrelevant to a player.
-- **Class Features**: Most class features exist, but need data entry. Things added from here will need to have custom modifiers added.
-- **Classes**: CRB, COM and TR classes are in here.
-- **Conditions**: CRB conditions added.
-- **Equipment**: There are some things missing (some personal, magical and technological items come to mind), but nearly all weapons and armor are in here. 
-- **Feats**: Most feats are added.
-- **Races**: Most races are added.
-- **Spells**: Very nearly all spells are added.
-- **Starship Actions**: All added.
-- **Starship Components**: Most starship components are added.
-- **Themes**: All themes but the most recent are added.
-- **Universal Creature Rules**: Unsure. Irrelevant to a player.
-- **SFRPG Rules**: Used to make lists which are easier to read, sorting weapons and armor by type, spells by class, etc. Not up to date. Missing most things added after CRB.
-- **Tables / Rolltables**: Has a rollable table that lets you roll for the confusion condition.
+- **Alien Archives**: Various Monsters and NPCs, divided into folders by source. Light grey folders and `(TBC)` markers indicate known missing entities.
+- **Archetype Features**: Alternate class features that come from archetypes. Most include relevant automation where supported by the system.
+- **Characters**: Starfinder Iconic characters (pre-made characters) of each class at levels 1, 4, & 8.
+- **Class Features**: Features that come from classes directly. Most include relevant automation where supported by the system.
+- **Classes**: Character classes.
+- **Conditions**: Effect items for each condition. These are applied via the token HUD or character sheet, you shouldn't need to access them directly.
+- **Creature Companions**: Creature companions built using the NPC sheet.
+- **Effects**: Effect items for specific spells, features, and equipment.
+- **Equipment**: Physical items that characters and NPCs would use, including weapons, armor, upgrades, augmentations, consumables, gear, ammunition, etc.
+- **Feats**: Regular and Combat feats available as player options.
+- **Hazards**: Hazards actors for traps & similar.
+- **Macros**: Macros used to execute a specific sequence of actions, either as part of an item or feature or for GM quality-of-life automation.
+- **Setting**: Journals detailing the Starfinder setting.
+- **SFRPG Rules**: Journals detailing Starfinder 1st Edition game rules and optional rules.
+- **Species**: Species items for applying bonuses and penalties to Character actors.
+- **Species Features**: Feature items that are species-based.
+- **Spells**: Spell items.
+- **Starship Actions**: Actions that characters can perform while on a starship. These are called through the Starship sheet, you shouldn't need to access them directly.
+- **Starship Components**: Added to a Starship actor to represent systems, upgrades, etc.
+- **Starships**: Starship actors for pre-made Starship options.
+- **Summoned Creatures**: NPC actors representing creatures summoned by spells, features, etc.
+- **Tables**: Rollable tables for critical hits/fumbles, random character option selection, and features/spells/items where a die is rolled and an outcome is selected based on the value.
+- **Theme Features**: Feature items that are theme-based.
+- **Themes**: Theme character option items.
+- **Universal Creature Rules**: Feature options that are common to more than one creature, or a creature type.
 
-![image59](https://user-images.githubusercontent.com/2079751/169414944-35cdf249-67aa-41be-83d0-80f09d640177.png)
+<img width="714" height="954" alt="image" src="https://github.com/user-attachments/assets/d300c9a3-606c-4e3e-9fd8-bfe44079751a" />
 
-Click Compendium Packs in the sidebar and pick a compendium. Drag and drop an item to your character sheet. It’s now on your character.
+To open a compendium, click the Compendium Packs button (red) in the sidebar and pick a compendium (blue). You can search for an item in the compendium window that opens via the search bar. To add an item to an actor, drag it from the compendium to the actor's sheet or to a token on a scene. If dragging to a token (or actor sheet opened by double-clicking a token), note that if the token is not linked to its parent actor the item will only be added to that token's instance of the actor, not the parent actor in the Actors directory.
 
-You can search for an item in the compendium window that opens. At the bottom of the compendium sidebar, there is also an alternative to open the equipment, spells and starship components compendiums in a window that lets you filter on certain properties, like weapon type and subtype.
+At the bottom of the compendium sidebar, you can also see the buttons to open Compendium Browsers. These will allow you to search the compendiums (and Actor/Item directories) in a more granular manner, filtering them by a selection of properties. There are four compendium browsers, one each for Aliens (Alien Archives), Spells, Equipment, and Starships (Starship Parts). For more information on the compendium browsers, see the [Compendium Browsers](https://github.com/foundryvtt-starfinder/foundryvtt-starfinder/wiki/Starfinder-Compendiums) section of the Compendiums page.
 
 
 
 # Using Skills, Items and Abilities
-
 Clicking something that is “rollable” opens up a roll dialogue window. You can add any situational bonus (or penalties) in the Situational Bonus window. You can choose Roll Mode to either be public, privately to only GM, privately for yourself. 
 
 ![image39](https://user-images.githubusercontent.com/2079751/169414912-cb25a116-cf6f-4d2b-96f8-43447073974e.png)
